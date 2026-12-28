@@ -12,18 +12,24 @@ for (const file of fs.readdirSync(root).filter(name => name.endsWith('.html'))) 
     test(`${file} initializes the Google Ads tag once without recording a conversion on load`, () => {
         const html = fs.readFileSync(path.join(root, file), 'utf8');
         const head = html.split('<head>')[1].split('</head>')[0];
-        assert.equal((head.match(/src="https:\/\/www.googletagmanager.com\/gtag\/js\?id=AW-18476545759"/g) || []).length, 1);
         assert.equal((head.match(/AW-\d+/g) || []).length, 2, `${file} should load only the current Google Ads tag`);
-        const context = { window: {} };
-        vm.createContext(context);
-        for (const match of head.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
-            // Browser window globals share the global scope.
+        for (const hostname of ['www.proeventexhibitworks.my', 'proeventexhibitworks.my', '127.0.0.1', '192.168.0.1', 'preview.vercel.app']) {
+            const scripts = [];
+            const context = {
+                location: { hostname },
+                document: { createElement: () => ({}), head: { append: tag => scripts.push(tag.src) } }
+            };
             context.window = context;
-            vm.runInContext(match[1], context);
+            vm.createContext(context);
+            for (const match of head.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+                vm.runInContext(match[1], context);
+            }
+            const live = ['www.proeventexhibitworks.my','proeventexhibitworks.my'].includes(hostname);
+            assert.deepEqual(scripts, live ? ['https://www.googletagmanager.com/gtag/js?id=AW-18476545759'] : []);
+            const calls = context.dataLayer.map(args => Array.from(args));
+            assert.equal(calls.filter(args => args[0] === 'config' && args[1] === 'AW-18476545759').length, 1);
+            assert.equal(calls.filter(args => args[0] === 'event').length, 0);
         }
-        const calls = context.dataLayer.map(args => Array.from(args));
-        assert.equal(calls.filter(args => args[0] === 'config' && args[1] === 'AW-18476545759').length, 1);
-        assert.equal(calls.filter(args => args[0] === 'event').length, 0);
     });
 }
 
@@ -60,20 +66,27 @@ async function submit(outcome, tracking = true) {
     const success = { hidden: true };
     const error = { hidden: true };
     const form = {
+        action: 'https://formspree.io/f/test-only',
         addEventListener: (_, fn) => { callback = fn; },
         querySelector: () => button,
         reset() { this.resetCalled = true; }
     };
+    let destination;
     const context = {
         document: { getElementById: id => ({ contactForm: form, formSuccess: success, formError: error })[id] },
         FormData: class { get() { return 'test'; } append() {} },
-        fetch: async () => { if (outcome === 'network') throw new Error('offline'); return { ok: outcome }; },
-        window: {}
+        fetch: async url => {
+            destination = url;
+            if (outcome === 'network') throw new Error('offline');
+            return { ok: outcome };
+        },
+        window: {crypto: require('node:crypto').webcrypto}
     };
     if (tracking) context.window.gtag = (...args) => calls.push(args);
     vm.runInNewContext(script, context);
     assert.equal(calls.length, 0);
     await callback({ preventDefault() {} });
+    assert.equal(destination, form.action, 'JavaScript and HTML must use the same notification workflow');
     assert.equal(button.disabled, false);
     return { calls, form, success, error };
 }

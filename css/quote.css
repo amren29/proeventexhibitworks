@@ -1,0 +1,56 @@
+.quote-heading {
+    display:flex; align-items:center; justify-content:space-between;
+    flex-wrap:wrap; gap:8px; margin-bottom:18px;
+}
+.quote-heading .eyebrow { margin-bottom:0 }
+.quote-language {
+    display:inline-flex; align-items:center; gap:7px; min-height:42px;
+    padding:0 14px; border:1px solid var(--line); border-radius:99px;
+    font-size:14px; font-weight:640; letter-spacing:-.015em;
+}
+.quote-language:hover { border-color:var(--ink) }
+.quote-example {
+    display:flex; align-items:center; gap:10px; padding:14px 16px;
+    border-radius:6px; background:#e2f5e9; color:#205f36;
+    font-size:15px; line-height:1.4; font-weight:600;
+}
+.quote-example a { text-decoration:underline; text-underline-offset:3px }
+#cf-message { scroll-margin-block:20px }
+.quote-file-choice {
+    display:flex; align-items:center; gap:12px; min-height:46px;
+    padding:12px 15px; border-radius:6px; background:#eef7f1;
+    color:#18452f; cursor:pointer; font-size:15px; font-weight:600; line-height:1.4;
+}
+.quote-file-choice input {
+    flex:none; width:20px; height:20px; accent-color:#11643c; cursor:pointer;
+}
+.form-privacy a { color:var(--ink); text-decoration:underline; text-underline-offset:3px; font-weight:600 }
+.form-feedback--success { line-height:1.5; font-size:15px }
+.enquiry-receipt {
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    gap:4px 16px; margin:12px 0; padding:12px 0;
+    border-block:1px solid rgba(32,95,54,.22);
+}
+#enquiry-number { user-select:all; font-variant-numeric:tabular-nums; letter-spacing:.04em }
+@media (min-width:921px) and (max-width:1120px) {
+    :lang(ms) .masthead nav { gap:17px }
+    :lang(ms) .masthead nav a { font-size:14px; white-space:nowrap }
+    :lang(ms) .masthead .btn { padding-inline:14px; gap:10px }
+}
+@media (max-width:380px), (min-width:921px) and (max-width:1010px) {
+    .quote-heading .eyebrow { letter-spacing:.08em; gap:8px; font-size:11px }
+    .quote-heading .eyebrow::before { width:20px }
+    .quote-language { padding:0 10px; font-size:13px }
+}
+/* Let the full sample stay readable as the form narrows. */
+.quote-example:not([hidden]) ~ .form-group #cf-message {
+    field-sizing:content; min-height:124px; max-height:24rem;
+}
+@supports not (field-sizing:content) {
+    @media (max-width:1120px) {
+        .quote-example:not([hidden]) ~ .form-group #cf-message { min-height:12rem }
+    }
+    @media (max-width:480px) {
+        .quote-example:not([hidden]) ~ .form-group #cf-message { min-height:19rem }
+    }
+}

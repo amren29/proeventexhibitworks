@@ -4,56 +4,48 @@
     <meta charset="UTF-8">
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18476545759"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-18476545759');
+        // Preview traffic must stay out of the advertising reports.
+        if (['www.proeventexhibitworks.my', 'proeventexhibitworks.my'].includes(location.hostname)) {
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18476545759';
+            document.head.append(tag);
+        }
     </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Pro Event & Exhibit Works — East Malaysia's event management and exhibit works specialist based in Kota Kinabalu, Sabah. From grand launches, roadshows, and brand activations to exhibition booths and custom event structures across East Malaysia.">
-    <meta name="keywords" content="Event Agency Kota Kinabalu, Exhibition Agency Sabah, Exhibition Booth Design Sabah, Corporate Event Sabah, Trade Show Sabah, Event Management Kota Kinabalu, Event Planner Sabah, Exhibition Contractor Malaysia, Booth Fabrication Sabah, Event Management Sabah, Grand Launching Sabah, Roadshow Sabah, Brand Activation Sabah, Gala Dinner Sabah, Corporate Dinner Sabah">
-    <meta name="author" content="Pro Event & Exhibit Works">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://proeventexhibition.my/">
-
-    <!-- Open Graph -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Events &amp; Exhibitions in Kota Kinabalu, Sabah | Pro Event &amp; Exhibit Works</title>
+    <meta name="description" content="From corporate dinners and brand activations to custom exhibition booths, Pro Event &amp; Exhibit Works plans, builds and manages events across East Malaysia.">
+    <meta name="author" content="Pro Event &amp; Exhibit Works">
+    <link rel="canonical" href="https://www.proeventexhibitworks.my/">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pro Event & Exhibit Works">
-    <meta property="og:url" content="https://proeventexhibition.my/">
-    <meta property="og:title" content="Pro Event & Exhibit Works | Event Management &amp; Exhibit Specialist">
-    <meta property="og:description" content="East Malaysia's event management and exhibit works specialist. From grand launches, roadshows, and brand activations to exhibition booths and custom event structures across East Malaysia.">
-    <meta property="og:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <!-- Twitter Card -->
+    <meta property="og:site_name" content="Pro Event &amp; Exhibit Works">
+    <meta property="og:url" content="https://www.proeventexhibitworks.my/">
+    <meta property="og:title" content="Events &amp; Exhibitions in Kota Kinabalu, Sabah | Pro Event &amp; Exhibit Works">
+    <meta property="og:description" content="From corporate dinners and brand activations to custom exhibition booths, Pro Event &amp; Exhibit Works plans, builds and manages events across East Malaysia.">
+    <meta property="og:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Pro Event & Exhibit Works | Creating Extraordinary Experiences">
-    <meta name="twitter:description" content="East Malaysia's premium event and exhibition agency. Exhibition booth design, corporate events, trade shows, and more.">
-    <meta name="twitter:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <title>Pro Event & Exhibit Works | Creating Extraordinary Experiences</title>
-
-    <!-- Favicon -->
+    <meta name="twitter:title" content="Events &amp; Exhibitions in Kota Kinabalu, Sabah | Pro Event &amp; Exhibit Works">
+    <meta name="twitter:description" content="From corporate dinners and brand activations to custom exhibition booths, Pro Event &amp; Exhibit Works plans, builds and manages events across East Malaysia.">
+    <meta name="twitter:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <link rel="icon" type="image/png" href="logo/FAVICON.png">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
-    <!-- JSON-LD: LocalBusiness -->
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=756ca479">
+    <link rel="stylesheet" href="css/insights.css?v=f8c81e23">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Pro Event & Exhibit Works",
-      "description": "East Malaysia's premium event and exhibition agency based in Kota Kinabalu, Sabah. Specialising in exhibition booth design, corporate events, trade shows, conferences, and brand activations.",
-      "url": "https://proeventexhibition.my",
-      "telephone": "+60189023676",
-      "email": "proeventexhibitworks@gmail.com",
+      "description": "From corporate dinners and brand activations to custom exhibition booths, Pro Event & Exhibit Works plans, builds and manages events across East Malaysia.",
+      "url": "https://www.proeventexhibitworks.my/",
+      "telephone": "+60183570998",
+      "email": "events@proeventexhibitworks.my",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kota Kinabalu",
@@ -65,888 +57,368 @@
         "latitude": 5.9804,
         "longitude": 116.0735
       },
-      "areaServed": ["Sabah", "Sarawak", "East Malaysia"],
-      "serviceType": ["Event Management", "Creative & Design", "Booth Design & Fabrication", "Event Carpentry & Custom Fabrication", "AV, Lighting & Stage Production", "Printing & Branding Solutions", "Event Rental", "Logistics, Installation & Manpower"],
-      "sameAs": [
-        "https://share.google/ZHMvuiocebom73YUZ"
+      "areaServed": [
+        "Sabah",
+        "Sarawak",
+        "East Malaysia"
       ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "5",
-        "bestRating": "5"
-      }
+      "serviceType": [
+        "Event Management",
+        "Creative & Design",
+        "Booth Design & Fabrication",
+        "Booth Installation Only",
+        "Event Carpentry & Custom Fabrication",
+        "Event Decoration",
+        "AV, Lighting & Stage Production",
+        "Photo & Video",
+        "Printing & Branding Solutions",
+        "Event Rental",
+        "Logistics, Installation & Manpower"
+      ],
+      "sameAs": [
+        "https://share.google/ZHMvuiocebom73YUZ",
+        "https://www.instagram.com/proeventexhibitworks/"
+      ]
     }
     </script>
 </head>
-<body>
-
-    <!-- ===== NAVIGATION ===== -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="index.html" class="nav__logo">
-                <span class="nav__logo-name">Pro Event &amp; Exhibit Works</span>
-            </a>
-            <ul class="nav__links">
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="services.html" class="nav__link">Services</a></li>
-                <li><a href="products.html" class="nav__link">Products</a></li>
-                <li><a href="portfolio.html" class="nav__link">Portfolio</a></li>
-                <li><a href="faq.html" class="nav__link">FAQ</a></li>
-                <li><a href="contact.html" class="nav__link">Contact Us</a></li>
-                <li><a href="contact.html" class="nav__link nav__link--cta">Get a Quote</a></li>
-            </ul>
-            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+<body class="home" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap masthead">
+            <a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a>
+            <nav id="navigation" aria-label="Main">
+                <a href="./" aria-current="page">Home</a>
+                <a href="services">Services</a>
+                <a href="portfolio">Portfolio</a>
+                <a href="products">Products</a>
+                <a href="about">About</a>
+                <a href="insights">Insights</a>
+                <a href="faq">FAQ</a>
+            </nav>
+            <a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="nav__mobile" id="mobileMenu">
-        <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">&#x2715;</button>
-        <ul>
-            <li><a href="about.html" class="nav__mobile-link">About</a></li>
-            <li><a href="services.html" class="nav__mobile-link">Services</a></li>
-            <li><a href="products.html" class="nav__mobile-link">Products</a></li>
-            <li><a href="portfolio.html" class="nav__mobile-link">Portfolio</a></li>
-            <li><a href="faq.html" class="nav__mobile-link">FAQ</a></li>
-            <li><a href="contact.html" class="nav__mobile-link">Contact Us</a></li>
-            <li><a href="contact.html" class="nav__mobile-link nav__mobile-link--cta">Get a Quote</a></li>
-        </ul>
-    </div>
-
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="home">
-        <div class="hero__bg">
-            <div class="hero__glow hero__glow--1"></div>
-            <div class="hero__glow hero__glow--2"></div>
-            <div class="hero__grid"></div>
-        </div>
-
-        <div class="hero__container">
-            <div class="hero__content">
-                <div class="hero__badge fade-up">
-                    <span class="hero__badge-dot"></span>
-                    East Malaysia's Event Management &amp; Exhibit Works Specialist
-                </div>
-                <h1 class="hero__title fade-up">
-                    Creating
-                    <span class="hero__title-em">Extraordinary</span>
-                    Experiences
-                </h1>
-                <p class="hero__subtitle fade-up">
-                    Based in Kota Kinabalu, Sabah — from grand launches, roadshows, and brand activations to exhibition booths and custom event structures, we deliver extraordinary experiences across East Malaysia.
-                </p>
-                <div class="hero__ctas fade-up">
-                    <a href="contact.html" class="btn btn--primary">Get a Quote</a>
-                    <a href="#portfolio" class="btn btn--secondary">View Our Work</a>
-                </div>
+    </header>
+    <main id="main">
+        <section class="hero" id="home" aria-label="Event highlights" aria-roledescription="carousel">
+            <div class="slides">
+                <img src="images/projects/maxis-kaamatan.jpg" class="active" alt="The illuminated Maxis Kaamatan stage at KDCA" fetchpriority="high">
+                <img src="images/projects/playground.jpg" alt="The Playground KK custom exhibition stand" fetchpriority="low" aria-hidden="true">
+                <img src="images/projects/market.jpg" alt="Christmas Market at The Playground KK" fetchpriority="low" aria-hidden="true">
             </div>
-        </div>
-
-        <div class="hero__scroll">
-            <span class="hero__scroll-text">Scroll</span>
-            <div class="hero__scroll-line"></div>
-        </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section class="about" id="about">
-        <div class="about__container">
-            <div class="about__image-col fade-up">
-                <div class="about__image">
-                    <!-- Swap Unsplash URL for your own event photo when ready -->
-                    
-                </div>
-                <div class="about__image-tag">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <span>Serving Sabah &amp; Sarawak</span>
-                </div>
-            </div>
-            <div class="about__content fade-up">
-                <span class="section-eyebrow">About Us</span>
-                <h2 class="section-title">Built to Produce.<br>Made to Impress.</h2>
-                <p class="about__text"><strong>Pro Event &amp; Exhibit Works</strong> is a one-stop event solutions provider, bringing together expertise in event management, exhibition solutions, and custom fabrication under one trusted brand.</p>
-                <p class="about__text">As a one-stop event solutions provider, we help businesses, government agencies, organizations, and brands create impactful events through creative design, quality craftsmanship, and professional execution — from concept to completion.</p>
-                <div class="about__stats">
-                    <div class="about__stat">
-                        <span class="about__stat-num">500<span class="about__stat-plus">+</span></span>
-                        <span class="about__stat-label">Projects</span>
-                    </div>
-                    <div class="about__stat-divider"></div>
-                    <div class="about__stat">
-                        <span class="about__stat-num">200<span class="about__stat-plus">+</span></span>
-                        <span class="about__stat-label">Clients</span>
-                    </div>
-                    <div class="about__stat-divider"></div>
-                    <div class="about__stat">
-                        <span class="about__stat-num">10<span class="about__stat-plus">+</span></span>
-                        <span class="about__stat-label">Years</span>
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">Kota Kinabalu, Sabah</p>
+                    <h1><span class="hero-line">Events &amp;</span> <span class="hero-line">Exhibitions<span>.</span></span></h1>
+                    <p>We plan and produce corporate events and build custom exhibition booths across East Malaysia.</p>
+                    <div class="buttons">
+                        <a class="btn" href="#portfolio">View our work <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M6 19h13V6"/></svg></a>
+                        <a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a>
                     </div>
                 </div>
-                <a href="contact.html" class="btn btn--primary" style="margin-top:8px;">Work With Us</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== SERVICES ===== -->
-    <section class="services" id="services">
-        <div class="services__container">
-            <div class="section-header fade-up">
-                <span class="section-eyebrow">What We Do</span>
-                <h2 class="section-title">Event Management &amp;<br>Exhibit Works</h2>
-                <p class="section-subtitle">From concept to completion — we design, build, and deliver so you can focus on what matters.</p>
-            </div>
-            <div class="services__grid">
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Event Management</h3>
-                    <p class="service-card__desc">Full-scale event management and on-ground execution for grand launching ceremonies, roadshows, brand activations, gala dinners, corporate conferences, product launches, exhibitions, and more.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Creative &amp; Design</h3>
-                    <p class="service-card__desc">Creative concepts, 3D visualizations, exhibition booth design, stage design, branding, and graphic design that bring ideas to life.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Booth Design &amp; Fabrication</h3>
-                    <p class="service-card__desc">Custom exhibition booths, modular display systems, retail displays, and bespoke exhibition structures built to showcase your brand.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Event Carpentry &amp; Custom Fabrication</h3>
-                    <p class="service-card__desc">In-house fabrication of backdrops, arches, stages, kiosks, display counters, props, and custom-built installations crafted to your specifications.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
-                    </div>
-                    <h3 class="service-card__title">AV, Lighting &amp; Stage Production</h3>
-                    <p class="service-card__desc">Professional sound systems, LED screens, lighting, staging, and technical production for events of all sizes.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Printing &amp; Branding Solutions</h3>
-                    <p class="service-card__desc">Large-format printing, banners, backdrops, signage, stickers, promotional materials, and event graphics that make your message stand out.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 010 7.07"/><path d="M19.07 4.93a10 10 0 010 14.14"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Event Rental</h3>
-                    <p class="service-card__desc">Rental services for tents, canopies, furniture, staging, LED screens, lighting, sound systems, and display equipment — delivered and set up on-site.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                    </div>
-                    <h3 class="service-card__title">Logistics, Installation &amp; Manpower</h3>
-                    <p class="service-card__desc">Reliable transportation, installation, dismantling, event crew, and on-site technical support to ensure every project runs smoothly and professionally.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== PORTFOLIO ===== -->
-    <section class="portfolio" id="portfolio">
-        <div class="portfolio__container">
-            <div class="section-header fade-up">
-                <span class="section-eyebrow">Our Work</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">A selection of our finest work across Sabah, Sarawak, and East Malaysia.</p>
-            </div>
-
-            <div class="portfolio__grid">
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--1"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="pavilion">
-                    <div class="portfolio-item__image portfolio-img--2"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="pavilion">
-                    <div class="portfolio-item__image portfolio-img--3"></div>
-                </div>
-                <div class="portfolio-item portfolio-item--wide fade-up" data-category="tradeshow">
-                    <div class="portfolio-item__image portfolio-img--4"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--5"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--6"></div>
-                </div>
-                <div class="portfolio-item portfolio-item--wide fade-up" data-category="pavilion">
-                    <div class="portfolio-item__image portfolio-img--7"></div>
-                </div>
-            </div>
-
-            <div class="portfolio__more fade-up">
-                <a href="contact.html" class="btn btn--secondary">See More</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== PROCESS ===== -->
-    <section class="process" id="process">
-        <div class="process__container">
-            <div class="section-header fade-up">
-                <span class="section-eyebrow">How We Work</span>
-                <h2 class="section-title">Our Process</h2>
-                <p class="section-subtitle">A proven methodology ensuring every project is delivered on time, on budget, and beyond expectations.</p>
-            </div>
-            <div class="process__grid">
-                <div class="process-card fade-up">
-                    <div class="process-card__num">01</div>
-                    <div class="process-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-                    </div>
-                    <h3 class="process-card__title">Consultation</h3>
-                    <p class="process-card__desc">We begin with a deep understanding of your goals, vision, audience, and budget to craft the perfect event strategy.</p>
-                </div>
-                <div class="process-card fade-up">
-                    <div class="process-card__num">02</div>
-                    <div class="process-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                    </div>
-                    <h3 class="process-card__title">Creative Design</h3>
-                    <p class="process-card__desc">Our creative team develops concepts, 3D renders, and detailed design plans for your review and approval.</p>
-                </div>
-                <div class="process-card fade-up">
-                    <div class="process-card__num">03</div>
-                    <div class="process-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
-                    </div>
-                    <h3 class="process-card__title">Production</h3>
-                    <p class="process-card__desc">We handle all fabrication, printing, equipment sourcing, and logistics with precision and quality control.</p>
-                </div>
-                <div class="process-card fade-up">
-                    <div class="process-card__num">04</div>
-                    <div class="process-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                    </div>
-                    <h3 class="process-card__title">Installation</h3>
-                    <p class="process-card__desc">Our experienced crew installs every element to perfection, ensuring the venue is ready well before the event.</p>
-                </div>
-                <div class="process-card fade-up">
-                    <div class="process-card__num">05</div>
-                    <div class="process-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    </div>
-                    <h3 class="process-card__title">Event Day</h3>
-                    <p class="process-card__desc">On the day, our production crew is on-site to run operations, troubleshoot, and ensure a flawless experience from start to finish.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== WHY CHOOSE US ===== -->
-    <section class="why-us" id="why-us">
-        <div class="why-us__container">
-            <div class="why-us__header fade-up">
-                <span class="section-eyebrow">Why Choose Us</span>
-                <h2 class="section-title">The Pro Event &amp; Exhibit Works Difference</h2>
-            </div>
-            <div class="why-us__grid">
-                <div class="why-card fade-up">
-                    <div class="why-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-                    </div>
-                    <h3 class="why-card__title">East Malaysia Expertise</h3>
-                    <p class="why-card__desc">Deep local knowledge of venues, suppliers, regulations, and the business landscape across Sabah and Sarawak.</p>
-                </div>
-                <div class="why-card fade-up">
-                    <div class="why-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    </div>
-                    <h3 class="why-card__title">Premium Quality</h3>
-                    <p class="why-card__desc">We never compromise — from materials and craftsmanship to service delivery and client communication, every detail matters.</p>
-                </div>
-                <div class="why-card fade-up">
-                    <div class="why-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                    </div>
-                    <h3 class="why-card__title">Creative Design</h3>
-                    <p class="why-card__desc">Innovative concepts and bold creative direction that makes your brand stand out from every competitor at the event.</p>
-                </div>
-                <div class="why-card fade-up">
-                    <div class="why-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-                    </div>
-                    <h3 class="why-card__title">Professional Team</h3>
-                    <p class="why-card__desc">A dedicated team of experienced designers, fabricators, and production specialists who genuinely care about your success.</p>
-                </div>
-                <div class="why-card fade-up">
-                    <div class="why-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"/></svg>
-                    </div>
-                    <h3 class="why-card__title">Reliable Delivery</h3>
-                    <p class="why-card__desc">We understand deadlines are non-negotiable in events. We deliver on time, every single time, without compromising quality.</p>
-                </div>
-                <div class="why-card fade-up">
-                    <div class="why-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                    </div>
-                    <h3 class="why-card__title">End-to-End Production</h3>
-                    <p class="why-card__desc">From the first consultation to post-event dismantling — we handle every detail so you can focus on your business.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== STATISTICS ===== -->
-    <section class="stats" id="stats">
-        <div class="stats__bg">
-            <div class="stats__glow stats__glow--1"></div>
-            <div class="stats__glow stats__glow--2"></div>
-            <div class="stats__glow stats__glow--3"></div>
-            <div class="stats__dots"></div>
-        </div>
-        <div class="stats__container">
-            <div class="stats__header fade-up">
-                <span class="section-eyebrow">By The Numbers</span>
-                <h2 class="stats__heading">Results That Speak<br>For Themselves</h2>
-            </div>
-            <div class="stats__row">
-                <div class="stat-item fade-up">
-                    <div class="stat-item__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    </div>
-                    <div class="stat-item__num"><span class="counter" data-target="500">0</span><span class="stat-item__suffix">+</span></div>
-                    <span class="stat-item__accent"></span>
-                    <div class="stat-item__label">Projects Completed</div>
-                    <p class="stat-item__desc">Exhibitions, events &amp; activations delivered across East Malaysia</p>
-                </div>
-                <div class="stat-item fade-up">
-                    <div class="stat-item__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-                    </div>
-                    <div class="stat-item__num"><span class="counter" data-target="200">0</span><span class="stat-item__suffix">+</span></div>
-                    <span class="stat-item__accent"></span>
-                    <div class="stat-item__label">Satisfied Clients</div>
-                    <p class="stat-item__desc">Government agencies, corporations, universities &amp; brands trust us</p>
-                </div>
-                <div class="stat-item fade-up">
-                    <div class="stat-item__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    </div>
-                    <div class="stat-item__num"><span class="counter" data-target="10">0</span><span class="stat-item__suffix">+</span></div>
-                    <span class="stat-item__accent"></span>
-                    <div class="stat-item__label">Years Experience</div>
-                    <p class="stat-item__desc">A decade of expertise in exhibition &amp; event management in Sabah</p>
-                </div>
-                <div class="stat-item fade-up">
-                    <div class="stat-item__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-                    </div>
-                    <div class="stat-item__num stat-item__num--word">East<br>Malaysia</div>
-                    <span class="stat-item__accent"></span>
-                    <div class="stat-item__label">Coverage Area</div>
-                    <p class="stat-item__desc">Serving clients from Kota Kinabalu to Kuching and beyond</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== CLIENTS ===== -->
-    <section class="clients" id="clients">
-        <div class="clients__container">
-            <div class="section-header fade-up">
-                <span class="section-eyebrow">Trusted By</span>
-                <h2 class="section-title">Our Clients</h2>
-                <p class="section-subtitle">Proud to serve leading organizations across government, corporate, education, and hospitality in East Malaysia.</p>
-            </div>
-        </div>
-        <div class="clients__grid-wrap">
-            <div class="clients__grid">
-                <!-- Government & GLCs -->
-                <div class="client-logo">
-                    <img src="client logo/Coat_of_arms_of_Sabah.svg.webp" alt="Sabah State Government" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/KKLW.png" alt="KKLW" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/kpsti-logo-white-line-rv2.png" alt="KPSTI" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Sabah_Tourism_Board.png" alt="Sabah Tourism Board" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/rtm.png" alt="RTM" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Logo_FELDA_(Black)_-_Small.png" alt="FELDA" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/ffce95e2a2a18b4dd2aaa0fe635c10df66aa2621761b0.webp" alt="Universiti Malaysia Sabah" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Lembaga Koko Malaysia.png" alt="Lembaga Koko Malaysia" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/PETRONAS_Logo_(2013).png" alt="Petronas" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Malaysia_Airports_Logo.svg" alt="Malaysia Airports" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Logo-Ringkas.png" alt="Sabah Electricity" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/LOGO SAWIT KINABALU.png" alt="Sawit Kinabalu" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/cropped-header-logo-sedco.png" alt="SEDCO" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/images.jpeg" alt="Unifi" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/PTTEP_Logo.svg" alt="PTTEP" loading="lazy">
-                </div>
-                <!-- Corporate -->
-                <div class="client-logo">
-                    <img src="client logo/AMM_logo_-02-768x768.png" alt="ExxonMobil" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/maxis-logo.jpg" alt="Maxis" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Hotlink.png" alt="Hotlink" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/red one.png" alt="redONE" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/watson.jpg" alt="Watsons" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/images.png" alt="CelcomDigi" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/gamuda land.jpg" alt="Gamuda Land" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/ioi logo.svg" alt="IOI Group" loading="lazy">
-                </div>
-                <div class="client-logo">
-                    <img src="client logo/Media_Prima_logo.svg" alt="Media Prima" loading="lazy">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== GOOGLE REVIEWS ===== -->
-    <section class="testimonials" id="testimonials">
-        <div class="testimonials__container">
-            <div class="section-header fade-up">
-                <span class="section-eyebrow">Google Reviews</span>
-                <h2 class="section-title">What Our Clients Say</h2>
-            </div>
-            <!-- Overall rating strip -->
-            <div class="g-rating-strip fade-up">
-                <svg class="g-rating-strip__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-label="Google">
-                    <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                    <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                    <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                    <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                </svg>
-                <div class="g-rating-strip__score">5.0</div>
-                <div class="g-rating-strip__stars">
-                    <span class="g-star filled">★</span><span class="g-star filled">★</span><span class="g-star filled">★</span><span class="g-star filled">★</span><span class="g-star filled">★</span>
-                </div>
-                <div class="g-rating-strip__label">Based on Google Reviews</div>
-            </div>
-            <div class="testi-marquee">
-                <div class="testi-track">
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">AA</div>
-                            <div class="testi-card__meta">
-                                <strong>Aina Ainatul</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
+                <div class="hero-bottom">
+                    <a class="scroll-link" href="#clients"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m8-8-8 8-8-8"/></svg> Scroll to explore</a>
+                    <div class="controls" hidden>
+                        <div class="progress" aria-live="polite" aria-atomic="true">
+                            <span id="slide-number">01</span>
+                            <span class="track"></span>
+                            <span>03</span>
+                            <span class="sr-only" id="slide-description">The illuminated Maxis Kaamatan stage at KDCA</span>
                         </div>
-                        <p class="testi-card__text">Excellent work!!!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">JJ</div>
-                            <div class="testi-card__meta">
-                                <strong>Jeslee Osmond Jeris</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Excellent experience!!! Don't need to worry. They're expert at their jobbed!!!. Trust me!!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">WA</div>
-                            <div class="testi-card__meta">
-                                <strong>Wan Akmal</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">I used AV Service recently and had a very good experience. The service was fast, professional, and reliable. The staff were very helpful, friendly, and willing to answer all my questions. They completed the work quickly and efficiently. I am very satisfied with the service and would highly recommend AV Service to anyone looking for quality assistance. Thank you for the excellent service!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">YI</div>
-                            <div class="testi-card__meta">
-                                <strong>Yasindra Indra</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Excellent service! Very professional, helpful, and easy to work with. The team was responsive and ensured everything ran smoothly. Highly recommended for anyone looking for event solutions in Sabah. Thank you for the great support!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">NZ</div>
-                            <div class="testi-card__meta">
-                                <strong>Nabilah Zulkifli</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Highly recommended. Thank you for managing our event. We will definitely use your services again in the future.</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">AA</div>
-                            <div class="testi-card__meta">
-                                <strong>Aina Ainatul</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Excellent work!!!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">JJ</div>
-                            <div class="testi-card__meta">
-                                <strong>Jeslee Osmond Jeris</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Excellent experience!!! Don't need to worry. They're expert at their jobbed!!!. Trust me!!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">WA</div>
-                            <div class="testi-card__meta">
-                                <strong>Wan Akmal</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">I used AV Service recently and had a very good experience. The service was fast, professional, and reliable. The staff were very helpful, friendly, and willing to answer all my questions. They completed the work quickly and efficiently. I am very satisfied with the service and would highly recommend AV Service to anyone looking for quality assistance. Thank you for the excellent service!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">YI</div>
-                            <div class="testi-card__meta">
-                                <strong>Yasindra Indra</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Excellent service! Very professional, helpful, and easy to work with. The team was responsive and ensured everything ran smoothly. Highly recommended for anyone looking for event solutions in Sabah. Thank you for the great support!</p>
-                    </div>
-                    <div class="testi-card">
-                        <div class="testi-card__top">
-                            <div class="testi-card__avatar">NZ</div>
-                            <div class="testi-card__meta">
-                                <strong>Nabilah Zulkifli</strong>
-                                <div class="testi-card__stars">★★★★★</div>
-                            </div>
-                            <svg class="testi-card__g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                        </svg>
-                        </div>
-                        <p class="testi-card__text">Highly recommended. Thank you for managing our event. We will definitely use your services again in the future.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonials__cta fade-up">
-                <a href="https://share.google/ZHMvuiocebom73YUZ" target="_blank" rel="noopener" class="g-review-btn">
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18">
-                        <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                        <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                        <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                        <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                    </svg>
-                    View All Reviews on Google
-                </a>
-            </div>
-        </div>
-    </section>
-
-        <!-- ===== FAQ ===== -->
-    <section class="faq" id="faq">
-        <div class="faq__container">
-            <div class="faq__content fade-up">
-                <span class="section-eyebrow">FAQ</span>
-                <h2 class="faq__title">Frequently Asked Questions</h2>
-                <p class="faq__subtitle">Everything you need to know before working with us.</p>
-
-                <div class="faq__list">
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            What types of events do you handle?
-                            <span class="faq__icon"></span>
+                        <button class="circle rotation" type="button" aria-label="Pause slideshow" hidden>
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="2" pathLength="100"/>
+                                <path class="pause" fill="currentColor" d="M18 16h4v16h-4zm8 0h4v16h-4z"/>
+                                <path class="play" fill="currentColor" d="M19 15v18l14-9z"/>
+                            </svg>
                         </button>
-                        <div class="faq__answer">
-                            <p>We handle a wide range of events including grand launching ceremonies, roadshows, brand activations, gala dinners, corporate conferences, product launches, award nights, exhibitions, teambuilding events, and promotional campaigns. If you have something unique in mind, let us know — we love a challenge.</p>
-                        </div>
+                        <button class="circle previous" type="button" aria-label="Previous slide"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+                        <button class="circle next" type="button" aria-label="Next slide"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
                     </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            How far in advance should I book?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>We recommend reaching out at least 4–6 weeks before your event date for standard projects, and 8–12 weeks for large-scale exhibitions or multi-venue events. That said, we do accommodate urgent requests — contact us and we'll let you know what's possible.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            Do you only operate in Sabah?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Our main base is in Kota Kinabalu, Sabah, but we regularly serve clients across East Malaysia including Sarawak, Labuan, and beyond. We also take on select projects in Peninsular Malaysia for existing clients.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            What is included in your booth design &amp; fabrication service?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Our booth design &amp; fabrication service covers concept development, 3D visualization, in-house fabrication, material sourcing, on-site installation, and post-event dismantling. We also offer add-ons such as AV equipment, lighting, large-format printing, branded signage, and event manpower.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            How do I get a quote?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Simply fill in our <a href="contact.html">Get a Quote</a> form or reach out via WhatsApp. Share your event details, date, location, and any references — we'll get back to you with a proposal within 2 business days.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            What are your payment terms?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>We typically require a 50% deposit upon confirmation of the project, with the remaining balance due upon completion. For larger projects, a milestone-based payment schedule can be arranged. We accept bank transfers and e-wallets.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            Can you provide 3D design previews before production?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Yes. For exhibition booths and stage setups, we provide detailed 3D renderings before any fabrication begins. This allows you to review, request changes, and approve the design with full confidence before we build.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            Do you provide on-site support during the event?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Absolutely. Our team is on-site for installation, event day support, and post-event teardown. We don't just deliver and leave — we stay to make sure everything runs smoothly from start to finish.</p>
-                        </div>
-                    </div>
-
                 </div>
             </div>
+        </section>
 
-        </div>
-    </section>
-
-        <!-- ===== CTA ===== -->
-    <section class="cta" id="contact">
-        <div class="cta__glow"></div>
-        <div class="cta__container fade-up">
-            <p class="cta__eyebrow">Let's Work Together</p>
-            <h2 class="cta__title">Ready to Create Your<br>Next <em>Extraordinary</em> Event?</h2>
-            <p class="cta__sub">Based in Kota Kinabalu, Sabah &mdash; tell us about your project and we'll respond within 24 hours.</p>
-            <div class="cta__btns">
-                <a href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." class="btn btn--primary">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                    WhatsApp Us
-                </a>
-                <a href="contact.html" class="btn btn--secondary">Get a Quote</a>
+        <section class="partners" id="clients" aria-label="Our clients">
+            <div class="wrap">
+                <p>Trusted by</p>
+                <div class="logos">
+                    <img src="client%20logo/PETRONAS_Logo_(2013).png" alt="PETRONAS" class="petronas">
+                    <img src="client%20logo/maxis-logo.jpg" alt="Maxis" class="maxis">
+                    <img src="client%20logo/Malaysia_Airports_Logo.svg" alt="Malaysia Airports" class="airports">
+                    <img src="client%20logo/gamuda%20land.jpg" alt="Gamuda Land" class="gamuda">
+                    <img src="client%20logo/Media_Prima_logo.svg" alt="Media Prima" class="media-prima">
+                    <img src="client%20logo/watson.jpg" alt="Watsons" class="watsons">
+                </div>
             </div>
-            <div class="cta__info">
-                <span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Kota Kinabalu, Sabah
-                </span>
-                <span class="cta__sep">&middot;</span>
-                <span>+6018 902 3676</span>
-                <span class="cta__sep">&middot;</span>
-                <span>proeventexhibitworks@gmail.com</span>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__grid">
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo">
-                        <span class="footer__logo-name">Pro Event &amp; Exhibit Works</span>
+        <section class="section wrap" id="portfolio">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Portfolio</p>
+                    <h2>Selected work<span>.</span></h2>
+                </div>
+                <a href="portfolio" class="text-link">View portfolio <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            </div>
+            <div class="work-grid">
+                <article class="work-card" id="playground" data-category="booths" data-study="project-playground">
+                    <a href="images/projects/playground.jpg" class="project-link" aria-label="View The Playground KK">
+                        <div class="photo">
+                            <img src="images/projects/playground.jpg" alt="Illuminated photo frame and coffee cart at The Playground KK exhibition booth" loading="eager">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>3</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Exhibition booth<span>6 × 3 m</span></p><h3>The Playground KK</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
                     </a>
-                    <p class="footer__tagline">Creating Extraordinary Experiences</p>
-                    <p class="footer__desc">East Malaysia's premium event and exhibition agency — delivering creative solutions from Kota Kinabalu to the rest of East Malaysia.</p>
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                </article>
+                <article class="work-card" id="maxis" data-category="activations" data-study="project-maxis">
+                    <a href="images/projects/maxis.jpg" class="project-link" aria-label="View Maxis Kaamatan at KDCA">
+                        <div class="photo">
+                            <img src="images/projects/maxis.jpg" alt="Green lighting outlining the musical instruments on the Maxis activation at KDCA" loading="eager">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>5</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Kaamatan 2026</span></p><h3>Maxis Kaamatan at KDCA</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="market" data-category="events">
+                    <a href="images/projects/market.jpg" class="project-link" aria-label="View The Playground KK Christmas Market">
+                        <div class="photo">
+                            <img src="images/projects/market.jpg" alt="Guests and vendors under the Christmas Market marquee" loading="lazy">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>3</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Event production<span>850 visits</span></p><h3>The Playground KK Christmas Market</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <dialog class="viewer" aria-labelledby="viewer-title">
+            <div class="viewer-inner">
+                <button type="button" class="circle close" aria-label="Close project"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+                <div class="viewer-media">
+                    <img alt="" class="viewer-image">
+                    <div class="viewer-thumbs" role="group" aria-label="Project images"></div>
+                </div>
+                <div class="viewer-caption">
+                    <div class="viewer-summary" aria-live="polite">
+                        <p class="eyebrow"></p>
+                        <h2 id="viewer-title"></h2>
+                        <p class="viewer-description"></p>
+                        <a class="viewer-study text-link" hidden>Read case study <span aria-hidden="true">↗</span></a>
                     </div>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Services</h4>
-                    <ul class="footer__links">
-                        <li><a href="services.html">Event Management</a></li>
-                        <li><a href="services.html">Creative &amp; Design</a></li>
-                        <li><a href="services.html">Booth Design &amp; Fabrication</a></li>
-                        <li><a href="services.html">AV, Lighting &amp; Stage Production</a></li>
-                        <li><a href="services.html">Printing &amp; Branding Solutions</a></li>
-                        <li><a href="services.html">Event Rental</a></li>
-                        <li><a href="services.html">Custom Fabrication</a></li>
-                        <li><a href="services.html">Logistics &amp; Manpower</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Company</h4>
-                    <ul class="footer__links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Contact</h4>
-                    <ul class="footer__contact-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Kota Kinabalu, Sabah</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.99v.93z"/></svg><a href="tel:+60189023676">+6018 902 3676</a></li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:proeventexhibitworks@gmail.com">proeventexhibitworks@gmail.com</a></li>
-                    </ul>
-                    <div class="footer__coverage">
-                        <span>Coverage Area</span>
-                        <p>Sabah &nbsp;&middot;&nbsp; Sarawak &nbsp;&middot;&nbsp; East Malaysia</p>
+                    <div class="viewer-actions">
+                        <a class="btn viewer-quote" href="contact"><span>Get a quote</span> <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <div class="viewer-sharing">
+                            <a class="text-link viewer-chat" href="https://wa.me/60183570998" target="_blank" rel="noopener">Ask on WhatsApp <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                            <div class="viewer-copy-actions">
+                                <button type="button" class="text-link viewer-copy-project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H5a2 2 0 0 0-2 2v10h2"/></svg>Copy project link</button>
+                                <button type="button" class="text-link viewer-copy">Copy photo link</button>
+                            </div>
+                            <span class="viewer-copy-status" role="status"></span>
+                            <input class="viewer-link" type="text" aria-label="Link to this photo" readonly hidden>
+                        </div>
+                    </div>
+                    <div class="controls">
+                        <button type="button" class="circle previous" aria-label="Previous project"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+                        <span>Browse projects</span>
+                        <button type="button" class="circle next" aria-label="Next project"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
                     </div>
                 </div>
             </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Pro Event &amp; Exhibit Works. All rights reserved.</p>
-                <p>Kota Kinabalu, Sabah, Malaysia</p>
+        </dialog>
+
+        <section class="wash" id="services">
+            <div class="section wrap split">
+                <div>
+                    <p class="eyebrow">Our services</p>
+                    <h2>What we do<span>.</span></h2>
+                    <a class="text-link" href="services">All services <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                </div>
+                <div class="list">
+                <details name="service">
+                    <summary><span class="number">01</span>Event Management</summary>
+                    <div><p>Corporate dinners, conferences, launches and roadshows. We plan the programme, guest arrivals and vendor schedule, then run the event on site.</p><a class="service-detail" href="corporate-events-kota-kinabalu">Corporate events <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="text-link" href="contact?service=Event%20Management">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">02</span>Booth Design &amp; Fabrication</summary>
+                    <div><p>We design and build your stand from a brief or agency drawings. Your quote lists the counters, graphics and lighting you choose. Our crew installs and dismantles the stand.</p><a class="service-detail" href="exhibition-booth-contractor-kota-kinabalu">Exhibition booths <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="text-link" href="contact?service=Booth%20Design%20%26%20Fabrication">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">03</span>AV, Lighting &amp; Stage Production</summary>
+                    <div><p>We plan the stage layout, coordinate sound, lighting and LED screens with technical partners, and rehearse cues with your presenters.</p><a class="service-detail" href="led-screen-rental-sabah">LED screen rental <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="text-link" href="contact?service=AV%2C%20Lighting%20%26%20Stage%20Production">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">04</span>Creative &amp; Design</summary>
+                    <div><p>Our designers develop the event identity and adapt it for invitations, screen graphics, signage and 3D previews.</p><a class="text-link" href="contact?service=Creative%20%26%20Design">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">05</span>Event Carpentry &amp; Custom Fabrication</summary>
+                    <div><p>Our workshop builds entrance arches, backdrops, product displays and counters to fit your venue and floor plan.</p><a class="text-link" href="contact?service=Event%20Carpentry%20%26%20Custom%20Fabrication">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section wrap reasons" id="why-us" aria-labelledby="why-heading">
+            <div>
+                <p class="eyebrow">Working with Pro Event</p>
+                <h2 id="why-heading">Why choose us<span>?</span></h2>
+                <ul class="reasons-list">
+                    <li>
+                        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26 13c0 7-10 16-10 16S6 20 6 13a10 10 0 1 1 20 0Z"/><circle cx="16" cy="13" r="3.5"/></svg>
+                        <div><h3>A local team in Sabah</h3><p>Our Kota Kinabalu team coordinates venue access, suppliers and deliveries for your event.</p></div>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 12 6.5v13L16 29 4 22.5v-13L16 3Zm0 26V16m12-6.5L16 16 4 9.5M10 6.25l12 6.5"/></svg>
+                        <div><h3>3D design previews</h3><p>Check your layout, sightlines and branding in 3D before we start building.</p></div>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m3 19 16-16 10 10-16 16L3 19Zm4-4 4 4m0-8 2.5 2.5M15 7l4 4"/><path d="M21 26h8m-4-4v7"/></svg>
+                        <div><h3>In-house fabrication</h3><p>Our workshop builds counters, backdrops and displays to fit your floor plan.</p></div>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28V5h24v23M4 12h24M9 28V12m14 16V12M2 28h28m-17-8 2 2 4-5"/></svg>
+                        <div><h3>On-site installation</h3><p>Our crew handles setup and dismantling, including booths supplied by your agency.</p></div>
+                    </li>
+                </ul>
+            </div>
+            <section class="project-film" id="behind-the-scenes" aria-labelledby="film-heading">
+                <h3 id="film-heading">Behind the scenes</h3>
+                <video id="maxis-film" width="720" height="900" autoplay muted playsinline loop controls
+                       loading="lazy" preload="none" poster="images/projects/maxis-stage.jpg"
+                       src="media/maxis-kaamatan-2026.mp4" aria-label="Maxis Kaamatan 2026 stage build and event photos" aria-describedby="film-description">
+                    <track kind="captions" src="media/maxis-kaamatan-2026.vtt" srclang="en" label="English">
+                    <a href="media/maxis-kaamatan-2026.mp4">Watch Maxis Kaamatan 2026</a>
+                </video>
+                <p class="film-error" role="alert" hidden>Video unavailable. <a href="portfolio#maxis">View the Maxis project photos</a></p>
+                <div class="film-details">
+                    <div>
+                        <p class="film-name">Maxis Kaamatan 2026</p>
+                        <p id="film-description">From 3D design to the finished stage at KDCA, Penampang.</p>
+                    </div>
+                    <a class="text-link" href="portfolio#maxis">View project <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                </div>
+            </section>
+        </section>
+
+        <section class="reviews section wrap" id="testimonials" aria-labelledby="reviews-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Selected Google reviews</p>
+                    <h2 id="reviews-heading">What clients say<span>.</span></h2>
+                </div>
+                <a href="https://www.google.com/search?q=Pro+Event+%26+Exhibit+Works&amp;kgmid=/g/11z37yg0w5#lrd=0x890d8dfb53670f9f:0x41c54a68310e2e41,1,,,," target="_blank" rel="noopener" class="text-link">Read all reviews on Google <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            </div>
+            <div class="review-grid">
+                <figure class="featured-review">
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“The team was responsive and ensured everything ran smoothly. Highly recommended for anyone looking for event solutions in Sabah.”</blockquote>
+                    <figcaption>Yasindra Indra</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“The service was fast, professional, and reliable. The staff were very helpful, friendly, and willing to answer all my questions.”</blockquote>
+                    <figcaption>Wan Akmal</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“Highly recommended. Thank you for managing our event. We will definitely use your services again in the future.”</blockquote>
+                    <figcaption>Nabilah Zulkifli</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“Excellent experience!!! Don't need to worry.”</blockquote>
+                    <figcaption>Jeslee Osmond Jeris</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“Excellent work!!!”</blockquote>
+                    <figcaption>Aina Ainatul</figcaption>
+                </figure>
+            </div>
+        </section>
+        <!-- Insights start -->
+        <section class="home-guides wrap section" id="insights" aria-labelledby="insights-heading">
+            <div class="section-heading">
+                <div><p class="eyebrow">Planning guides</p><h2 id="insights-heading">Insights<span>.</span></h2></div>
+                <a href="insights" class="text-link">All insights <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            </div>
+            <div class="guide-grid">
+            <article class="guide-card">
+                <a href="event-management-company-kota-kinabalu">
+                    <div class="photo"><img src="images/projects/risda-2026.jpg" alt="" loading="lazy"></div>
+                    <span class="guide-meta">Event planning<span>2 min read</span></span>
+                    <div class="guide-card-title"><h3>How to choose an event management company in Kota Kinabalu</h3><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+                </a>
+            </article>
+            <article class="guide-card">
+                <a href="product-launch-sabah">
+                    <div class="photo"><img src="images/projects/cortina-watch.jpg" alt="" loading="lazy"></div>
+                    <span class="guide-meta">Brand events<span>2 min read</span></span>
+                    <div class="guide-card-title"><h3>How to plan a product launch in Sabah</h3><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+                </a>
+            </article>
+            <article class="guide-card">
+                <a href="roadshow-planning-sabah">
+                    <div class="photo"><img src="images/projects/hla-roadshow-sabah.jpg" alt="" loading="lazy"></div>
+                    <span class="guide-meta">Roadshows<span>2 min read</span></span>
+                    <div class="guide-card-title"><h3>A practical guide to running a roadshow in Sabah</h3><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+                </a>
+            </article>
+            </div>
+        </section>
+        <!-- Insights end -->
+        <section class="closing" id="contact">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Planning an event<span>?</span></h2>
+                    <p>Send us your date, venue and a brief outline of what you need.</p>
+                </div>
+                <div class="buttons"><a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a><p>Kota Kinabalu, Sabah, Malaysia</p></div>
+                <div class="footer-links">
+                    <a href="services">Services</a>
+                    <a href="portfolio">Portfolio</a>
+                    <a href="products">Products</a>
+                    <a href="about">About us</a>
+                    <a href="insights">Insights</a>
+                    <a href="faq">FAQ</a>
+                    <a href="contact">Contact us</a>
+                    <a href="privacy">Privacy notice</a>
+                </div>
+                <div class="footer-contact">
+                    <a href="mailto:events@proeventexhibitworks.my">events@proeventexhibitworks.my</a>
+                    <a href="tel:+60183570998">018-357 0998</a>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener">Facebook <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <a href="https://www.instagram.com/proeventexhibitworks/" target="_blank" rel="noopener">Instagram <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="fine-print">
+                <span>© 2026 Pro Event &amp; Exhibit Works</span>
+                <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <!-- Back to top -->
-    <a class="wa-float" href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.862L.057 23.5a.5.5 0 00.609.61l5.79-1.453A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.952 9.952 0 01-5.187-1.449l-.361-.216-3.762.944.998-3.662-.235-.375A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    </a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-
-    <script src="js/main.js"></script>
+    <script src="js/projects.js?v=e984617e"></script>
+    <script src="js/source.js?v=b38d000c"></script>
+    <script src="js/main.js?v=f22cdfae"></script>
 </body>
 </html>

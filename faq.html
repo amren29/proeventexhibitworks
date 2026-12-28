@@ -4,43 +4,38 @@
     <meta charset="UTF-8">
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18476545759"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-18476545759');
+        // Preview traffic must stay out of the advertising reports.
+        if (['www.proeventexhibitworks.my', 'proeventexhibitworks.my'].includes(location.hostname)) {
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18476545759';
+            document.head.append(tag);
+        }
     </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Frequently asked questions about Pro Event & Exhibit Works — event management, booth fabrication, coverage area, booking process, payment terms, and more.">
-    <meta name="author" content="Pro Event & Exhibit Works">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://proeventexhibition.my/faq.html">
-
-    <!-- Open Graph -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Frequently Asked Questions | Pro Event &amp; Exhibit Works</title>
+    <meta name="description" content="Find out when to book, what to send for an event quotation and what is included in a custom exhibition booth.">
+    <meta name="author" content="Pro Event &amp; Exhibit Works">
+    <link rel="canonical" href="https://www.proeventexhibitworks.my/faq">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pro Event & Exhibit Works">
-    <meta property="og:url" content="https://proeventexhibition.my/faq.html">
-    <meta property="og:title" content="FAQ | Pro Event &amp; Exhibit Works">
-    <meta property="og:description" content="Frequently asked questions about Pro Event &amp; Exhibit Works — event management, booth fabrication, coverage area, booking process, and more.">
-    <meta property="og:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <!-- Twitter Card -->
+    <meta property="og:site_name" content="Pro Event &amp; Exhibit Works">
+    <meta property="og:url" content="https://www.proeventexhibitworks.my/faq">
+    <meta property="og:title" content="Frequently Asked Questions | Pro Event &amp; Exhibit Works">
+    <meta property="og:description" content="Find out when to book, what to send for an event quotation and what is included in a custom exhibition booth.">
+    <meta property="og:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="FAQ | Pro Event & Exhibit Works">
-    <meta name="twitter:description" content="Frequently asked questions about Pro Event & Exhibit Works — event types, booking process, coverage area, payment terms, and more.">
-    <meta name="twitter:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <title>FAQ | Pro Event & Exhibit Works</title>
-
-    <!-- Favicon -->
+    <meta name="twitter:title" content="Frequently Asked Questions | Pro Event &amp; Exhibit Works">
+    <meta name="twitter:description" content="Find out when to book, what to send for an event quotation and what is included in a custom exhibition booth.">
+    <meta name="twitter:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <link rel="icon" type="image/png" href="logo/FAVICON.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- JSON-LD: FAQPage -->
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=756ca479">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -49,278 +44,172 @@
         {
           "@type": "Question",
           "name": "What types of events do you handle?",
-          "acceptedAnswer": {"@type": "Answer", "text": "We handle a wide range of events including grand launching ceremonies, roadshows, brand activations, gala dinners, corporate conferences, product launches, exhibitions, award nights, teambuilding events, and promotional campaigns. We also provide custom fabrication, AV & stage production, printing & branding, and event rental services."}
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We organise corporate dinners, conferences, awards ceremonies, launches, roadshows and public events. We also design and build exhibition booths, retail displays and brand activations."
+          }
         },
         {
           "@type": "Question",
           "name": "How far in advance should I book?",
-          "acceptedAnswer": {"@type": "Answer", "text": "We recommend reaching out at least 4–6 weeks before your event date for standard projects, and 8–12 weeks for large-scale exhibitions or multi-venue events."}
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Allow four to six weeks for a typical event and eight to twelve weeks for a large exhibition or a programme across several venues. For shorter timelines, share your date first so we can check availability."
+          }
         },
         {
           "@type": "Question",
-          "name": "Do you only operate in Sabah?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Our main base is in Kota Kinabalu, Sabah, but we regularly serve clients across East Malaysia including Sarawak, Labuan, and beyond."}
+          "name": "Do you work outside Sabah?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our team is based in Kota Kinabalu and also works in Sarawak and Labuan. The venue and installation schedule help us estimate transport and crew costs."
+          }
         },
         {
           "@type": "Question",
-          "name": "What is included in your booth design & fabrication service?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Our booth design & fabrication service covers concept development, 3D visualization, in-house fabrication, material sourcing, on-site installation, and post-event dismantling. Add-ons include AV equipment, lighting, large-format printing, branded signage, and event manpower."}
+          "name": "What does a custom booth include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We plan the layout, prepare a 3D design, build the stand, install it and dismantle it after the show. Your quote specifies which lights come with the stand. We price additional lighting, screens and furniture separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I see a 3D design before production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. For booth and stage projects, you can review the layout and request changes before fabrication. If you already have drawings, we can quote for the build and installation."
+          }
         },
         {
           "@type": "Question",
           "name": "How do I get a quote?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Simply fill in our Get a Quote form or reach out via WhatsApp. Share your event details, date, location, and any references — we'll get back to you with a proposal within 2 business days."}
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send the date, venue and budget range through our enquiry form or WhatsApp. For an event, include the estimated guest count. For a booth, include the floor dimensions and which sides face the aisle. You can also paste a shared link to your floor plan, artwork or brief in the form."
+          }
         },
         {
           "@type": "Question",
           "name": "What are your payment terms?",
-          "acceptedAnswer": {"@type": "Answer", "text": "We typically require a 50% deposit upon confirmation of the project, with the remaining balance due upon completion. We accept bank transfers and e-wallets."}
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard terms are a 50% deposit to confirm your booking and the balance on completion. Your quotation sets out the payment schedule for your project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will your team be there on the day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our crew handles setup, on-site coordination and dismantling. For live programmes, we also brief the technical team and rehearse the sound, lighting and screen cues."
+          }
         }
       ]
     }
     </script>
 </head>
-<body>
-
-    <!-- ===== NAVIGATION ===== -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="index.html" class="nav__logo">
-                <span class="nav__logo-name">Pro Event &amp; Exhibit Works</span>
-            </a>
-            <ul class="nav__links">
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="services.html" class="nav__link">Services</a></li>
-                <li><a href="products.html" class="nav__link">Products</a></li>
-                <li><a href="portfolio.html" class="nav__link">Portfolio</a></li>
-                <li><a href="faq.html" class="nav__link nav__link--active">FAQ</a></li>
-                <li><a href="contact.html" class="nav__link">Contact Us</a></li>
-                <li><a href="contact.html" class="nav__link nav__link--cta">Get a Quote</a></li>
-            </ul>
-            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+<body class="faq-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap masthead">
+            <a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a>
+            <nav id="navigation" aria-label="Main">
+                <a href="./">Home</a>
+                <a href="services">Services</a>
+                <a href="portfolio">Portfolio</a>
+                <a href="products">Products</a>
+                <a href="about">About</a>
+                <a href="insights">Insights</a>
+                <a href="faq" aria-current="page">FAQ</a>
+            </nav>
+            <a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="nav__mobile" id="mobileMenu">
-        <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">&#x2715;</button>
-        <ul>
-            <li><a href="about.html" class="nav__mobile-link">About</a></li>
-            <li><a href="services.html" class="nav__mobile-link">Services</a></li>
-            <li><a href="products.html" class="nav__mobile-link">Products</a></li>
-            <li><a href="portfolio.html" class="nav__mobile-link">Portfolio</a></li>
-            <li><a href="faq.html" class="nav__mobile-link nav__mobile-link--active">FAQ</a></li>
-            <li><a href="contact.html" class="nav__mobile-link">Contact Us</a></li>
-            <li><a href="contact.html" class="nav__mobile-link nav__mobile-link--cta">Get a Quote</a></li>
-        </ul>
-    </div>
-
-    <!-- ===== PAGE HERO ===== -->
-    <section class="page-hero">
-        <div class="page-hero__bg"><div class="page-hero__glow"></div></div>
-        <div class="page-hero__container">
-            <a href="/" class="page-hero__back">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polyline points="15 18 9 12 15 6"/></svg>
-                Home
-            </a>
-            <span class="page-hero__eyebrow">FAQ</span>
-            <h1 class="page-hero__title">Frequently Asked <em class="page-hero__title-em">Questions</em></h1>
-            <p class="page-hero__sub">Everything you need to know before working with us.</p>
-        </div>
-    </section>
-
-    <!-- ===== FAQ ===== -->
-    <section class="faq" id="faq">
-        <div class="faq__container">
-
-            <div class="faq__content fade-up">
-                <span class="section-eyebrow">Common Questions</span>
-                <h2 class="faq__title">We've Got Answers</h2>
-                <p class="faq__subtitle">Can't find what you're looking for? <a href="contact.html" style="color:var(--red)">Contact us directly</a>.</p>
-
-                <div class="faq__list">
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            What types of events do you handle?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>We handle a wide range of events including grand launching ceremonies, roadshows, brand activations, gala dinners, corporate conferences, product launches, award nights, exhibitions, teambuilding events, and promotional campaigns. We also provide custom fabrication, AV &amp; stage production, printing &amp; branding, and event rental services. If you have something unique in mind, let us know — we love a challenge.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            How far in advance should I book?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>We recommend reaching out at least 4–6 weeks before your event date for standard projects, and 8–12 weeks for large-scale exhibitions or multi-venue events. That said, we do accommodate urgent requests — contact us and we'll let you know what's possible.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            Do you only operate in Sabah?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Our main base is in Kota Kinabalu, Sabah, but we regularly serve clients across East Malaysia including Sarawak, Labuan, and beyond. We also take on select projects in Peninsular Malaysia for existing clients.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            What is included in your booth design &amp; fabrication service?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Our booth design &amp; fabrication service covers concept development, 3D visualization, in-house fabrication, material sourcing, on-site installation, and post-event dismantling. We also offer add-ons such as AV equipment, lighting, large-format printing, branded signage, and event manpower.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            How do I get a quote?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Simply fill in our <a href="contact.html">Get a Quote</a> form or reach out via WhatsApp. Share your event details, date, location, and any references — we'll get back to you with a proposal within 2 business days.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            What are your payment terms?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>We typically require a 50% deposit upon confirmation of the project, with the remaining balance due upon completion. For larger projects, a milestone-based payment schedule can be arranged. We accept bank transfers and e-wallets.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            Can you provide 3D design previews before production?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Yes. For exhibition booths and stage setups, we provide detailed 3D renderings before any fabrication begins. This allows you to review, request changes, and approve the design with full confidence before we build.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq__item">
-                        <button class="faq__question" aria-expanded="false">
-                            Do you provide on-site support during the event?
-                            <span class="faq__icon"></span>
-                        </button>
-                        <div class="faq__answer">
-                            <p>Absolutely. Our team is on-site for installation, event day support, and post-event teardown. We don't just deliver and leave — we stay to make sure everything runs smoothly from start to finish.</p>
-                        </div>
-                    </div>
-
+    </header>
+    <main id="main">
+        <section class="intro wrap">
+            <p class="eyebrow">FAQ</p>
+            <h1>Common questions<span>.</span></h1>
+            <p>Planning a show or exhibition in East Malaysia? Here’s what to expect when you work with us.</p>
+        </section>
+        <section id="faq" class="wrap content" aria-label="Frequently asked questions">
+            <div class="list">
+                <details name="faq">
+                    <summary>What types of events do you handle?</summary>
+                    <p>We organise corporate dinners, conferences, awards ceremonies, launches, roadshows and public events. We also design and build exhibition booths, retail displays and brand activations.</p>
+                </details>
+                <details name="faq">
+                    <summary>How far in advance should I book?</summary>
+                    <p>Allow four to six weeks for a typical event and eight to twelve weeks for a large exhibition or a programme across several venues. For shorter timelines, share your date first so we can check availability.</p>
+                </details>
+                <details name="faq">
+                    <summary>Do you work outside Sabah?</summary>
+                    <p>Yes. Our team is based in Kota Kinabalu and also works in Sarawak and Labuan. The venue and installation schedule help us estimate transport and crew costs.</p>
+                </details>
+                <details name="faq">
+                    <summary>What does a custom booth include?</summary>
+                    <p>We plan the layout, prepare a 3D design, build the stand, install it and dismantle it after the show. Your quote specifies which lights come with the stand. We price additional lighting, screens and furniture separately.</p>
+                </details>
+                <details name="faq">
+                    <summary>Can I see a 3D design before production?</summary>
+                    <p>Yes. For booth and stage projects, you can review the layout and request changes before fabrication. If you already have drawings, we can quote for the build and installation.</p>
+                </details>
+                <details name="faq">
+                    <summary>How do I get a quote?</summary>
+                    <p>Send the date, venue and budget range through our <a href="contact">enquiry form</a> or <a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event.">WhatsApp</a>. For an event, include the estimated guest count. For a booth, include the floor dimensions and which sides face the aisle. You can also paste a shared link to your floor plan, artwork or brief in the form.</p>
+                </details>
+                <details name="faq">
+                    <summary>What are your payment terms?</summary>
+                    <p>Our standard terms are a 50% deposit to confirm your booking and the balance on completion. Your quotation sets out the payment schedule for your project.</p>
+                </details>
+                <details name="faq">
+                    <summary>Will your team be there on the day?</summary>
+                    <p>Yes. Our crew handles setup, on-site coordination and dismantling. For live programmes, we also brief the technical team and rehearse the sound, lighting and screen cues.</p>
+                </details>
+            </div>
+        </section>
+        <section class="closing" id="contact">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Planning an event<span>?</span></h2>
+                    <p>Send us your date, venue and a brief outline of what you need.</p>
                 </div>
+                <div class="buttons"><a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a></div>
             </div>
-
-        </div>
-    </section>
-
-        <!-- ===== CTA ===== -->
-    <section class="cta" id="contact">
-        <div class="cta__glow"></div>
-        <div class="cta__container fade-up">
-            <p class="cta__eyebrow">Let's Work Together</p>
-            <h2 class="cta__title">Ready to Create Your<br>Next <em>Extraordinary</em> Event?</h2>
-            <p class="cta__sub">Based in Kota Kinabalu, Sabah &mdash; tell us about your project and we'll respond within 24 hours.</p>
-            <div class="cta__btns">
-                <a href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." class="btn btn--primary">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                    WhatsApp Us
-                </a>
-                <a href="contact.html" class="btn btn--secondary">Get a Quote</a>
-            </div>
-            <div class="cta__info">
-                <span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Kota Kinabalu, Sabah
-                </span>
-                <span class="cta__sep">&middot;</span>
-                <span>+6018 902 3676</span>
-                <span class="cta__sep">&middot;</span>
-                <span>proeventexhibitworks@gmail.com</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
+        </section>
+    </main>
     <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__grid">
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo">
-                        <span class="footer__logo-name">Pro Event &amp; Exhibit Works</span>
-                    </a>
-                    <p class="footer__tagline">Creating Extraordinary Experiences</p>
-                    <p class="footer__desc">East Malaysia's premium event and exhibition agency — delivering creative solutions from Kota Kinabalu to the rest of East Malaysia.</p>
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-                    </div>
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a><p>Kota Kinabalu, Sabah, Malaysia</p></div>
+                <div class="footer-links">
+                    <a href="services">Services</a>
+                    <a href="portfolio">Portfolio</a>
+                    <a href="products">Products</a>
+                    <a href="about">About us</a>
+                    <a href="insights">Insights</a>
+                    <a href="faq">FAQ</a>
+                    <a href="contact">Contact us</a>
+                    <a href="privacy">Privacy notice</a>
                 </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Services</h4>
-                    <ul class="footer__links">
-                        <li><a href="services.html">Event Management</a></li>
-                        <li><a href="services.html">Creative &amp; Design</a></li>
-                        <li><a href="services.html">Booth Design &amp; Fabrication</a></li>
-                        <li><a href="services.html">AV, Lighting &amp; Stage Production</a></li>
-                        <li><a href="services.html">Printing &amp; Branding Solutions</a></li>
-                        <li><a href="services.html">Event Rental</a></li>
-                        <li><a href="services.html">Custom Fabrication</a></li>
-                        <li><a href="services.html">Logistics &amp; Manpower</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Company</h4>
-                    <ul class="footer__links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Contact</h4>
-                    <ul class="footer__contact-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Kota Kinabalu, Sabah</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.99v.93z"/></svg><a href="tel:+60189023676">+6018 902 3676</a></li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:proeventexhibitworks@gmail.com">proeventexhibitworks@gmail.com</a></li>
-                    </ul>
-                    <div class="footer__coverage">
-                        <span>Coverage Area</span>
-                        <p>Sabah &nbsp;&middot;&nbsp; Sarawak &nbsp;&middot;&nbsp; East Malaysia</p>
+                <div class="footer-contact">
+                    <a href="mailto:events@proeventexhibitworks.my">events@proeventexhibitworks.my</a>
+                    <a href="tel:+60183570998">018-357 0998</a>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener">Facebook <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <a href="https://www.instagram.com/proeventexhibitworks/" target="_blank" rel="noopener">Instagram <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
                     </div>
                 </div>
             </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Pro Event &amp; Exhibit Works. All rights reserved.</p>
-                <p>Kota Kinabalu, Sabah, Malaysia</p>
+            <div class="fine-print">
+                <span>© 2026 Pro Event &amp; Exhibit Works</span>
+                <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <a class="wa-float" href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.862L.057 23.5a.5.5 0 00.609.61l5.79-1.453A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.952 9.952 0 01-5.187-1.449l-.361-.216-3.762.944.998-3.662-.235-.375A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    </a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-
-    <script src="js/main.js"></script>
+    <script src="js/source.js?v=b38d000c"></script>
+    <script src="js/main.js?v=f22cdfae"></script>
 </body>
 </html>

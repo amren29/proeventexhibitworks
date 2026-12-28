@@ -1,0 +1,39 @@
+/* The error document is served at the missing URL, even several folders deep. */
+.recovery {
+    display:grid; grid-template-columns:1fr 1fr; align-items:center;
+    gap:clamp(32px,6vw,100px); padding-block:clamp(56px,6vw,110px);
+}
+.recovery .intro { padding:0 }
+.recovery .quote-heading { margin-bottom:clamp(24px,3vw,48px) }
+.recovery h1 { font-size:clamp(56px,6.6vw,106px); max-width:10ch; text-wrap:initial }
+.recovery h1 [lang] { color:var(--ink) }
+.recovery p:not(.eyebrow) {
+    max-width:44ch; margin-block:22px 30px; color:var(--muted);
+    font-size:clamp(17px,1.35vw,22px); line-height:1.6; text-wrap:pretty;
+}
+.recovery .buttons { gap:18px 28px }
+.recovery .text-link { min-height:44px }
+.recovery-art { width:100%; border-radius:8px; background:var(--wash) }
+.recovery-page .closing { border-bottom:1px solid #ffffff20 }
+.recovery-page .closing .wrap { border:0; padding-block:clamp(42px,4vw,72px) }
+.recovery-page .closing h2 { font-size:clamp(36px,4vw,62px) }
+/* Native fragment navigation also works if scripts are unavailable. */
+#ms:not(:target) .in-ms, #ms:target .in-en { display:none }
+@media (max-width:920px) {
+    .recovery { gap:30px; padding-block:44px }
+    .recovery .buttons { gap:12px 18px }
+    .recovery .btn { padding-inline:18px; gap:12px; font-size:15px }
+    .recovery .text-link { font-size:15px }
+}
+@media (max-width:760px) {
+    .recovery { grid-template-columns:1fr; padding-block:32px 36px }
+    .recovery h1 { font-size:clamp(45px,10.7vw,68px); max-width:unset; text-wrap:balance }
+    .recovery p:not(.eyebrow) { margin-block:14px 22px }
+    .recovery-art { max-width:440px; justify-self:center }
+}
+@media (max-width:380px) {
+    .recovery h1 { font-size:40px }
+    .recovery .buttons { gap:10px 16px }
+    .recovery .btn { font-size:14px; padding-inline:14px; gap:10px }
+    .recovery .text-link { font-size:14px }
+}

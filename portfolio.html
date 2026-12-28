@@ -4,241 +4,299 @@
     <meta charset="UTF-8">
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18476545759"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-18476545759');
+        // Preview traffic must stay out of the advertising reports.
+        if (['www.proeventexhibitworks.my', 'proeventexhibitworks.my'].includes(location.hostname)) {
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18476545759';
+            document.head.append(tag);
+        }
     </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Pro Event & Exhibit Works — featured production projects across exhibition booths, event builds, stage production, and brand activations in Sabah and East Malaysia.">
-    <meta name="author" content="Pro Event & Exhibit Works">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://proeventexhibition.my/portfolio.html">
-
-    <!-- Open Graph -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Event &amp; Exhibition Portfolio | Pro Event &amp; Exhibit Works</title>
+    <meta name="description" content="Explore exhibition booths, live events and brand activations by our team in Kota Kinabalu, Sabah.">
+    <meta name="author" content="Pro Event &amp; Exhibit Works">
+    <link rel="canonical" href="https://www.proeventexhibitworks.my/portfolio">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pro Event & Exhibit Works">
-    <meta property="og:url" content="https://proeventexhibition.my/portfolio.html">
-    <meta property="og:title" content="Portfolio | Pro Event &amp; Exhibit Works">
-    <meta property="og:description" content="Featured production projects — exhibition booth builds, event structures, stage production, and brand activations in Sabah and East Malaysia.">
-    <meta property="og:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <!-- Twitter Card -->
+    <meta property="og:site_name" content="Pro Event &amp; Exhibit Works">
+    <meta property="og:url" content="https://www.proeventexhibitworks.my/portfolio">
+    <meta property="og:title" content="Event &amp; Exhibition Portfolio | Pro Event &amp; Exhibit Works">
+    <meta property="og:description" content="Explore exhibition booths, live events and brand activations by our team in Kota Kinabalu, Sabah.">
+    <meta property="og:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Portfolio | Pro Event & Exhibit Works">
-    <meta name="twitter:description" content="Featured projects across exhibition booths, corporate events, conferences, and product launches in Sabah and East Malaysia.">
-    <meta name="twitter:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <title>Portfolio | Pro Event & Exhibit Works</title>
-
-    <!-- Favicon -->
+    <meta name="twitter:title" content="Event &amp; Exhibition Portfolio | Pro Event &amp; Exhibit Works">
+    <meta name="twitter:description" content="Explore exhibition booths, live events and brand activations by our team in Kota Kinabalu, Sabah.">
+    <meta name="twitter:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <link rel="icon" type="image/png" href="logo/FAVICON.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=756ca479">
 </head>
-<body>
-
-    <!-- ===== NAVIGATION ===== -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="index.html" class="nav__logo">
-                <span class="nav__logo-name">Pro Event &amp; Exhibit Works</span>
-            </a>
-            <ul class="nav__links">
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="services.html" class="nav__link">Services</a></li>
-                <li><a href="products.html" class="nav__link">Products</a></li>
-                <li><a href="portfolio.html" class="nav__link nav__link--active">Portfolio</a></li>
-                <li><a href="faq.html" class="nav__link">FAQ</a></li>
-                <li><a href="contact.html" class="nav__link">Contact Us</a></li>
-                <li><a href="contact.html" class="nav__link nav__link--cta">Get a Quote</a></li>
-            </ul>
-            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+<body class="portfolio-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap masthead">
+            <a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a>
+            <nav id="navigation" aria-label="Main">
+                <a href="./">Home</a>
+                <a href="services">Services</a>
+                <a href="portfolio" aria-current="page">Portfolio</a>
+                <a href="products">Products</a>
+                <a href="about">About</a>
+                <a href="insights">Insights</a>
+                <a href="faq">FAQ</a>
+            </nav>
+            <a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="nav__mobile" id="mobileMenu">
-        <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">&#x2715;</button>
-        <ul>
-            <li><a href="about.html" class="nav__mobile-link">About</a></li>
-            <li><a href="services.html" class="nav__mobile-link">Services</a></li>
-            <li><a href="products.html" class="nav__mobile-link">Products</a></li>
-            <li><a href="portfolio.html" class="nav__mobile-link nav__mobile-link--active">Portfolio</a></li>
-            <li><a href="faq.html" class="nav__mobile-link">FAQ</a></li>
-            <li><a href="contact.html" class="nav__mobile-link">Contact Us</a></li>
-            <li><a href="contact.html" class="nav__mobile-link nav__mobile-link--cta">Get a Quote</a></li>
-        </ul>
-    </div>
-
-    <!-- ===== PAGE HERO ===== -->
-    <section class="page-hero">
-        <div class="page-hero__bg"><div class="page-hero__glow"></div></div>
-        <div class="page-hero__container">
-            <a href="/" class="page-hero__back">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polyline points="15 18 9 12 15 6"/></svg>
-                Home
-            </a>
-            <span class="page-hero__eyebrow">Our Work</span>
-            <h1 class="page-hero__title">Featured <em class="page-hero__title-em">Projects</em></h1>
-            <p class="page-hero__sub">A selection of our finest work across Sabah, Sarawak, and East Malaysia.</p>
-        </div>
-    </section>
-
-    <!-- ===== PORTFOLIO ===== -->
-    <section class="portfolio" id="portfolio">
-        <div class="portfolio__container">
-            <div class="portfolio__grid">
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--1"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="pavilion">
-                    <div class="portfolio-item__image portfolio-img--2"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="pavilion">
-                    <div class="portfolio-item__image portfolio-img--3"></div>
-                </div>
-                <div class="portfolio-item portfolio-item--wide fade-up" data-category="tradeshow">
-                    <div class="portfolio-item__image portfolio-img--4"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--5"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--6"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="pavilion">
-                    <div class="portfolio-item__image portfolio-img--7"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--8"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--9"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--10"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--11"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--12"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--13"></div>
-                </div>
-                <div class="portfolio-item fade-up" data-category="booth">
-                    <div class="portfolio-item__image portfolio-img--14"></div>
-                </div>
+    </header>
+    <main id="main">
+        <section class="intro wrap">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Our work<span>.</span></h1>
+            <p>Explore our exhibition booths, live events and brand activations in Sabah. <a class="study-jump" href="#case-studies">Read case studies ↓</a></p>
+        </section>
+        <section class="wrap content" id="portfolio" aria-label="Projects">
+            <div class="filters" role="group" aria-label="Filter projects" hidden>
+                <button type="button" aria-pressed="true" data-filter="all">All projects</button>
+                <button type="button" aria-pressed="false" data-filter="booths">Booths &amp; installations</button>
+                <button type="button" aria-pressed="false" data-filter="events">Event production</button>
+                <button type="button" aria-pressed="false" data-filter="activations">Brand activations</button>
             </div>
-
-            <div class="portfolio__more fade-up">
-                <a href="contact.html" class="btn btn--secondary">See More</a>
-            </div>
-        </div>
-    </section>
-
-        <!-- ===== CTA ===== -->
-    <section class="cta" id="contact">
-        <div class="cta__glow"></div>
-        <div class="cta__container fade-up">
-            <p class="cta__eyebrow">Let's Work Together</p>
-            <h2 class="cta__title">Ready to Create Your<br>Next <em>Extraordinary</em> Event?</h2>
-            <p class="cta__sub">Based in Kota Kinabalu, Sabah &mdash; tell us about your project and we'll respond within 24 hours.</p>
-            <div class="cta__btns">
-                <a href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." class="btn btn--primary">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                    WhatsApp Us
-                </a>
-                <a href="contact.html" class="btn btn--secondary">Get a Quote</a>
-            </div>
-            <div class="cta__info">
-                <span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Kota Kinabalu, Sabah
-                </span>
-                <span class="cta__sep">&middot;</span>
-                <span>+6018 902 3676</span>
-                <span class="cta__sep">&middot;</span>
-                <span>proeventexhibitworks@gmail.com</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__grid">
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo">
-                        <span class="footer__logo-name">Pro Event &amp; Exhibit Works</span>
+            <div class="work-grid">
+                <article class="work-card" id="playground" data-category="booths" data-study="project-playground">
+                    <a href="images/projects/playground.jpg" class="project-link" aria-label="View The Playground KK">
+                        <div class="photo">
+                            <img src="images/projects/playground.jpg" alt="Illuminated photo frame and coffee cart at The Playground KK exhibition booth" loading="eager">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>3</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Exhibition booth<span>6 × 3 m</span></p><h3>The Playground KK</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
                     </a>
-                    <p class="footer__tagline">Creating Extraordinary Experiences</p>
-                    <p class="footer__desc">East Malaysia's premium event and exhibition agency — delivering creative solutions from Kota Kinabalu to the rest of East Malaysia.</p>
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                </article>
+                <article class="work-card" id="kitkat" data-category="booths">
+                    <a href="images/projects/kitkat-installation.jpg" class="project-link" aria-label="View KitKat F1 booth, installation only">
+                        <div class="photo">
+                            <img src="images/projects/kitkat-installation.jpg" alt="KitKat F1 booth with red display shelves and a chequered starting line" loading="eager">
+                        </div>
+                        <div class="caption">
+                            <div><p>Installation only</p><h3>KitKat F1 booth</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="maxis" data-category="activations" data-study="project-maxis">
+                    <a href="images/projects/maxis.jpg" class="project-link" aria-label="View Maxis Kaamatan at KDCA">
+                        <div class="photo">
+                            <img src="images/projects/maxis.jpg" alt="Green lighting outlining the musical instruments on the Maxis activation at KDCA" loading="eager">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>5</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Kaamatan 2026</span></p><h3>Maxis Kaamatan at KDCA</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="market" data-category="events">
+                    <a href="images/projects/market.jpg" class="project-link" aria-label="View The Playground KK Christmas Market">
+                        <div class="photo">
+                            <img src="images/projects/market.jpg" alt="Guests and vendors under the Christmas Market marquee" loading="lazy">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>3</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Event production<span>850 visits</span></p><h3>The Playground KK Christmas Market</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="hla" data-category="activations">
+                    <a href="images/projects/hla-roadshow-sabah.jpg" class="project-link" aria-label="View HLA Roadshow Sabah, 2 photos">
+                        <div class="photo">
+                            <img src="images/projects/hla-roadshow-sabah.jpg" alt="Freestanding HLA letters and clothing rails during setup in a shopping centre atrium" loading="lazy">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>2</span>
+                        </div>
+                        <div class="photo companion-photo">
+                            <img src="images/projects/hla-fitting-rooms.jpg" alt="Two curtained fitting rooms beside the white partition at the HLA roadshow" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Retail roadshow</span></p><h3>HLA Roadshow Sabah</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="cortina-watch" data-category="activations">
+                    <a href="images/projects/cortina-watch.jpg" class="project-link" aria-label="View Cortina Watch">
+                        <div class="photo">
+                            <img src="images/projects/cortina-watch.jpg" alt="Illuminated BREITLING letters on a circular bar with the Cortina Watch logo behind it" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Illuminated signage</span></p><h3>Cortina Watch</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="micf-2025" data-category="events">
+                    <a href="images/projects/micf-2025.webp" class="project-link" aria-label="View Malaysian International Cocoa Fair 2025">
+                        <div class="photo">
+                            <img src="images/projects/micf-2025.webp" alt="Golden MICF 2025 entrance arch with cocoa pods, greenery and white picket borders" width="1360" height="1020" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Event production<span>Entrance arch</span></p><h3>Malaysian International Cocoa Fair 2025</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="maxis-2025" data-category="activations" data-study="project-maxis-2025">
+                    <a href="images/projects/maxis-2025.webp" class="project-link" aria-label="View Maxis Kaamatan 2025">
+                        <div class="photo">
+                            <img src="images/projects/maxis-2025.webp" alt="Maxis Kaamatan 2025 outdoor booth with a green canopy, patterned corner posts and matching roadside flags" width="1280" height="960" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Outdoor booth</span></p><h3>Maxis Kaamatan 2025</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="jelajah-sme-2026" data-category="booths">
+                    <a href="images/projects/jelajah-sme-2026.webp" class="project-link" aria-label="View Jelajah SME 2026 wood fabrication">
+                        <div class="photo">
+                            <img src="images/projects/jelajah-sme-2026.webp" alt="View from the balcony of two Produk SME Lokal displays and a seating area in the mall atrium" width="810" height="1080" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Exhibition<span>Wood fabrication</span></p><h3>Jelajah SME 2026</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="risda-2026" data-category="events" data-study="project-risda-2026">
+                    <a href="images/projects/risda-2026.jpg" class="project-link" aria-label="View Konvensyen Pekebun Kecil 2026 – RISDA">
+                        <div class="photo">
+                            <img src="images/projects/risda-2026.jpg" alt="RISDA convention stage with three screens and blue lighting, viewed down the ballroom’s red-carpeted aisle" width="1080" height="810" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Event production<span>Convention stage</span></p><h3>Konvensyen Pekebun Kecil 2026 – RISDA</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="maxis-christmas-2026" data-category="activations">
+                    <a href="images/projects/maxis-christmas-2026.jpg" class="project-link" aria-label="View Christmas Tree – Maxis Sabah 2026, 3 photos">
+                        <div class="photo">
+                            <img src="images/projects/maxis-christmas-2026.jpg" alt="Maxis Sabah Christmas tree at night with a glowing gold bow and gift boxes around the base" width="810" height="1080" loading="lazy">
+                            <span class="view-count" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="12" rx="2"/><path d="M2 6v10a2 2 0 0 0 2 2h10"/></svg>3</span>
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Festive display</span></p><h3>Christmas Tree – Maxis Sabah 2026</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card" id="playground-christmas-tree" data-category="activations">
+                    <a href="images/projects/playground-christmas-tree.jpg" class="project-link" aria-label="View Christmas Tree – The Playground Sales Gallery Sabah">
+                        <div class="photo">
+                            <img src="images/projects/playground-christmas-tree.jpg" alt="Star-topped Christmas tree with glowing pink and gold tiers above colourful wrapped gifts at The Playground Sales Gallery" width="810" height="1080" loading="lazy">
+                        </div>
+                        <div class="caption">
+                            <div><p>Brand activation<span>Festive display</span></p><h3>Christmas Tree – <span>The Playground</span> Sales Gallery Sabah</h3></div>
+                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <dialog class="viewer" aria-labelledby="viewer-title">
+            <div class="viewer-inner">
+                <button type="button" class="circle close" aria-label="Close project"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+                <div class="viewer-media">
+                    <img alt="" class="viewer-image">
+                    <div class="viewer-thumbs" role="group" aria-label="Project images"></div>
+                </div>
+                <div class="viewer-caption">
+                    <div class="viewer-summary" aria-live="polite">
+                        <p class="eyebrow"></p>
+                        <h2 id="viewer-title"></h2>
+                        <p class="viewer-description"></p>
+                        <a class="viewer-study text-link" hidden>Read case study <span aria-hidden="true">↗</span></a>
                     </div>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Services</h4>
-                    <ul class="footer__links">
-                        <li><a href="services.html">Exhibition Booth Design</a></li>
-                        <li><a href="services.html">Trade Shows</a></li>
-                        <li><a href="services.html">Corporate Events</a></li>
-                        <li><a href="services.html">Conference Management</a></li>
-                        <li><a href="services.html">Stage Production</a></li>
-                        <li><a href="services.html">Product Launch</a></li>
-                        <li><a href="services.html">Brand Activation</a></li>
-                        <li><a href="services.html">Equipment Rental</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Company</h4>
-                    <ul class="footer__links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Contact</h4>
-                    <ul class="footer__contact-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Kota Kinabalu, Sabah</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.99v.93z"/></svg><a href="tel:+60189023676">+6018 902 3676</a></li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:proeventexhibitworks@gmail.com">proeventexhibitworks@gmail.com</a></li>
-                    </ul>
-                    <div class="footer__coverage">
-                        <span>Coverage Area</span>
-                        <p>Sabah &nbsp;&middot;&nbsp; Sarawak &nbsp;&middot;&nbsp; East Malaysia</p>
+                    <div class="viewer-actions">
+                        <a class="btn viewer-quote" href="contact"><span>Get a quote</span> <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <div class="viewer-sharing">
+                            <a class="text-link viewer-chat" href="https://wa.me/60183570998" target="_blank" rel="noopener">Ask on WhatsApp <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                            <div class="viewer-copy-actions">
+                                <button type="button" class="text-link viewer-copy-project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H5a2 2 0 0 0-2 2v10h2"/></svg>Copy project link</button>
+                                <button type="button" class="text-link viewer-copy">Copy photo link</button>
+                            </div>
+                            <span class="viewer-copy-status" role="status"></span>
+                            <input class="viewer-link" type="text" aria-label="Link to this photo" readonly hidden>
+                        </div>
+                    </div>
+                    <div class="controls">
+                        <button type="button" class="circle previous" aria-label="Previous project"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+                        <span>Browse projects</span>
+                        <button type="button" class="circle next" aria-label="Next project"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
                     </div>
                 </div>
             </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Pro Event &amp; Exhibit Works. All rights reserved.</p>
-                <p>Kota Kinabalu, Sabah, Malaysia</p>
+        </dialog>
+        <!-- Case studies -->
+        <section class="study-list wrap" id="case-studies">
+            <p class="eyebrow">Inside the build</p>
+            <h2>Case studies<span>.</span></h2>
+            <div><a href="project-playground">The Playground KK <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                <a href="project-maxis-2025">Maxis Kaamatan 2025 <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                <a href="project-maxis">Maxis Kaamatan 2026 at KDCA <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                <a href="project-risda-2026">RISDA’s Konvensyen Pekebun Kecil 2026 <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+        </section>
+        <!-- End case studies -->
+        <section class="closing" id="contact">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Planning an event<span>?</span></h2>
+                    <p>Send us your date, venue and a brief outline of what you need.</p>
+                </div>
+                <div class="buttons"><a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a><p>Kota Kinabalu, Sabah, Malaysia</p></div>
+                <div class="footer-links">
+                    <a href="services">Services</a>
+                    <a href="portfolio">Portfolio</a>
+                    <a href="products">Products</a>
+                    <a href="about">About us</a>
+                    <a href="insights">Insights</a>
+                    <a href="faq">FAQ</a>
+                    <a href="contact">Contact us</a>
+                    <a href="privacy">Privacy notice</a>
+                </div>
+                <div class="footer-contact">
+                    <a href="mailto:events@proeventexhibitworks.my">events@proeventexhibitworks.my</a>
+                    <a href="tel:+60183570998">018-357 0998</a>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener">Facebook <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <a href="https://www.instagram.com/proeventexhibitworks/" target="_blank" rel="noopener">Instagram <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="fine-print">
+                <span>© 2026 Pro Event &amp; Exhibit Works</span>
+                <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <a class="wa-float" href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.862L.057 23.5a.5.5 0 00.609.61l5.79-1.453A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.952 9.952 0 01-5.187-1.449l-.361-.216-3.762.944.998-3.662-.235-.375A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    </a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-
-    <script src="js/main.js"></script>
+    <script src="js/projects.js?v=e984617e"></script>
+    <script src="js/source.js?v=b38d000c"></script>
+    <script src="js/main.js?v=f22cdfae"></script>
 </body>
 </html>

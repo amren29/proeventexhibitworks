@@ -1,0 +1,7 @@
+tests/
+scripts/
+.DS_Store
+**/.DS_Store
+.env*
+**/__pycache__/
+**/*.sqlite3*

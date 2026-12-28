@@ -1,0 +1,40 @@
+.booth-plans { --plan-access:#006655 }
+.booth-plans .plan-intro {
+    max-width:70ch; margin-top:16px; color:#404047;
+    font-size:clamp(17px,1.24vw,20px); line-height:1.6;
+}
+.booth-plans .plan-grid {
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));
+    gap:28px 18px; margin-block:24px;
+}
+.booth-plans .plan-drawing {
+    background:var(--wash); color:var(--ink); border-radius:8px;
+    padding:18px 10px 10px;
+}
+.booth-plans .plan-drawing h3 {
+    display:flex; gap:10px; align-items:center; padding-inline:7px;
+    font-size:clamp(17px,1.34vw,21px); font-weight:650;
+    line-height:1.25; letter-spacing:-.034em;
+}
+.booth-plans .plan-drawing h3 span {
+    display:grid; place-items:center; flex:none; width:25px; height:25px;
+    border:1px solid #c7c7ca; border-radius:50%; font-size:13px; letter-spacing:0;
+}
+.booth-plans .plan-drawing svg {
+    width:min(100%,360px); height:auto; margin:16px auto 0;
+    font-size:14px; text-anchor:middle; font-weight:650;
+}
+.booth-plans .plan-grid figcaption {
+    margin-top:12px; color:#404047;
+    font-size:clamp(15px,1.1vw,18px); line-height:1.52; letter-spacing:-.01em;
+}
+.booth-plans .plan-key {
+    display:flex; flex-wrap:wrap; gap:10px 23px;
+    padding-top:16px; border-top:1px solid var(--line);
+    font-size:14px; line-height:1.45; font-weight:600;
+}
+.booth-plans .plan-key span { display:flex; align-items:center; gap:8px }
+.booth-plans .plan-wall { width:20px; height:4px; background:var(--ink) }
+.booth-plans .plan-staff { width:12px; height:12px; border-radius:50%; background:var(--ink) }
+.booth-plans .plan-counter { width:20px; height:9px; background:var(--accent); border-radius:1px }
+.booth-plans .plan-note { margin-top:10px; font-size:14px; line-height:1.5; color:var(--muted) }

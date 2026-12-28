@@ -1,4 +1,12 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "^(?:(?:www\\.)?proeventexhibition\\.my|proeventexhibitworks\\.my)$" }],
+      "destination": "https://www.proeventexhibitworks.my/:path",
+      "permanent": true
+    }
+  ]
 }

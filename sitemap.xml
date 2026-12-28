@@ -1,38 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://proeventexhibition.my/</loc>
+    <loc>https://www.proeventexhibitworks.my/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://proeventexhibition.my/about.html</loc>
+    <loc>https://www.proeventexhibitworks.my/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://proeventexhibition.my/services.html</loc>
+    <loc>https://www.proeventexhibitworks.my/services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://proeventexhibition.my/products.html</loc>
+    <loc>https://www.proeventexhibitworks.my/products</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://proeventexhibition.my/portfolio.html</loc>
+    <loc>https://www.proeventexhibitworks.my/portfolio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://proeventexhibition.my/faq.html</loc>
+    <loc>https://www.proeventexhibitworks.my/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://proeventexhibition.my/contact.html</loc>
+    <loc>https://www.proeventexhibitworks.my/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url><loc>https://www.proeventexhibitworks.my/privacy</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/privasi</loc></url>
+  <!-- Insights -->
+  <url><loc>https://www.proeventexhibitworks.my/insights</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/exhibition-booth-cost-sabah</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/event-management-company-kota-kinabalu</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/led-screen-rental-kota-kinabalu</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/shell-scheme-vs-custom-booth</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/product-launch-sabah</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/roadshow-planning-sabah</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/panduan</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/kos-booth-pameran-sabah</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/pilih-pengurus-acara-kota-kinabalu</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/sewa-skrin-led-kota-kinabalu</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/booth-standard-atau-tempahan-khas</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/pelancaran-produk-sabah</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/panduan-jerayawara-sabah</loc></url>
+  <!-- Services and case studies -->
+  <url><loc>https://www.proeventexhibitworks.my/exhibition-booth-contractor-kota-kinabalu</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/corporate-events-kota-kinabalu</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/led-screen-rental-sabah</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/project-playground</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/project-maxis-2025</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/project-maxis</loc></url>
+  <url><loc>https://www.proeventexhibitworks.my/project-risda-2026</loc></url>
 </urlset>

@@ -4,587 +4,155 @@
     <meta charset="UTF-8">
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18476545759"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-18476545759');
+        // Preview traffic must stay out of the advertising reports.
+        if (['www.proeventexhibitworks.my', 'proeventexhibitworks.my'].includes(location.hostname)) {
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18476545759';
+            document.head.append(tag);
+        }
     </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Equipment rental and production services by Pro Event & Exhibit Works — LED screens, lighting, sound systems, exhibition booths, and custom fabrication in Kota Kinabalu, Sabah.">
-    <meta name="author" content="Pro Event & Exhibit Works">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://proeventexhibition.my/products">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Event Equipment &amp; Products | Pro Event &amp; Exhibit Works</title>
+    <meta name="description" content="Explore lighting, sound systems, screens, stages, exhibition booths and furniture for your next event in East Malaysia.">
+    <meta name="author" content="Pro Event &amp; Exhibit Works">
+    <link rel="canonical" href="https://www.proeventexhibitworks.my/products">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pro Event & Exhibit Works">
-    <meta property="og:url" content="https://proeventexhibition.my/products">
-    <meta property="og:title" content="Equipment Rental &amp; Production | Pro Event &amp; Exhibit Works">
-    <meta property="og:description" content="Professional AV, lighting, staging, exhibition booths, and custom fabrication for hire across East Malaysia.">
-    <meta property="og:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
+    <meta property="og:site_name" content="Pro Event &amp; Exhibit Works">
+    <meta property="og:url" content="https://www.proeventexhibitworks.my/products">
+    <meta property="og:title" content="Event Equipment &amp; Products | Pro Event &amp; Exhibit Works">
+    <meta property="og:description" content="Explore lighting, sound systems, screens, stages, exhibition booths and furniture for your next event in East Malaysia.">
+    <meta property="og:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Equipment Rental & Products | Pro Event & Exhibit Works">
-    <meta name="twitter:description" content="Professional AV, lighting, staging, exhibition booths and event equipment for hire across East Malaysia.">
-    <meta name="twitter:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <title>Equipment Rental &amp; Products | Pro Event &amp; Exhibit Works</title>
+    <meta name="twitter:title" content="Event Equipment &amp; Products | Pro Event &amp; Exhibit Works">
+    <meta name="twitter:description" content="Explore lighting, sound systems, screens, stages, exhibition booths and furniture for your next event in East Malaysia.">
+    <meta name="twitter:image" content="https://www.proeventexhibitworks.my/images/projects/playground.jpg">
     <link rel="icon" type="image/png" href="logo/FAVICON.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=756ca479">
+    <link rel="stylesheet" href="css/catalogue.css?v=be74e74c">
 </head>
-<body>
-
-    <!-- ===== NAVIGATION ===== -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="index.html" class="nav__logo">
-                <span class="nav__logo-name">Pro Event &amp; Exhibit Works</span>
-            </a>
-            <ul class="nav__links">
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="services.html" class="nav__link">Services</a></li>
-                <li><a href="products.html" class="nav__link nav__link--active">Products</a></li>
-                <li><a href="portfolio.html" class="nav__link">Portfolio</a></li>
-                <li><a href="faq.html" class="nav__link">FAQ</a></li>
-                <li><a href="contact.html" class="nav__link">Contact Us</a></li>
-                <li><a href="contact.html" class="nav__link nav__link--cta">Get a Quote</a></li>
-            </ul>
-            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+<body class="products-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap masthead">
+            <a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a>
+            <nav id="navigation" aria-label="Main">
+                <a href="./">Home</a>
+                <a href="services">Services</a>
+                <a href="portfolio">Portfolio</a>
+                <a href="products" aria-current="page">Products</a>
+                <a href="about">About</a>
+                <a href="insights">Insights</a>
+                <a href="faq">FAQ</a>
+            </nav>
+            <a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="nav__mobile" id="mobileMenu">
-        <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">&#x2715;</button>
-        <ul>
-            <li><a href="about.html" class="nav__mobile-link">About</a></li>
-            <li><a href="services.html" class="nav__mobile-link">Services</a></li>
-            <li><a href="products.html" class="nav__mobile-link nav__mobile-link--active">Products</a></li>
-            <li><a href="portfolio.html" class="nav__mobile-link">Portfolio</a></li>
-            <li><a href="faq.html" class="nav__mobile-link">FAQ</a></li>
-            <li><a href="contact.html" class="nav__mobile-link">Contact Us</a></li>
-            <li><a href="contact.html" class="nav__mobile-link nav__mobile-link--cta">Get a Quote</a></li>
-        </ul>
-    </div>
-
-    <!-- ===== PAGE HERO ===== -->
-    <section class="page-hero">
-        <div class="page-hero__bg"><div class="page-hero__glow"></div></div>
-        <div class="page-hero__container">
-            <a href="index.html" class="page-hero__back">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polyline points="15 18 9 12 15 6"/></svg>
-                Home
-            </a>
-            <span class="page-hero__eyebrow">Equipment Rental</span>
-            <h1 class="page-hero__title">Event Equipment &amp; <em class="page-hero__title-em">Products</em></h1>
-            <p class="page-hero__sub">Professional AV, lighting, staging, and event equipment for hire — delivered and set up across East Malaysia.</p>
-        </div>
-    </section>
-
-    <!-- ===== PRODUCTS ===== -->
-    <section class="products" id="products">
-        <div class="products__container">
-
-            <div class="products__layout">
-
-                <!-- ===== SIDEBAR ===== -->
-                <aside class="products__sidebar">
-                    <div class="products__sidebar-inner">
-                        <h3 class="products__sidebar-title">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="15" height="15"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
-                            Categories
-                        </h3>
-                        <ul class="products__cat-list">
-                            <li><button class="cat-btn active" data-filter="all">All Products</button></li>
-                            <li><button class="cat-btn" data-filter="av">AV &amp; Screens</button></li>
-                            <li><button class="cat-btn" data-filter="lighting">Lighting</button></li>
-                            <li><button class="cat-btn" data-filter="stage">Stage &amp; Effects</button></li>
-                            <li><button class="cat-btn" data-filter="exhibition">Exhibition</button></li>
-                            <li><button class="cat-btn" data-filter="media">Photo &amp; Video</button></li>
-                            <li><button class="cat-btn" data-filter="entertainment">Entertainment</button></li>
-                            <li><button class="cat-btn" data-filter="furniture">Furniture</button></li>
-                            <li><button class="cat-btn" data-filter="decor">Decoration</button></li>
-                        </ul>
-                        <div class="products__sidebar-cta">
-                            <p>Can't find what you need?</p>
-                            <a href="contact.html" class="products__sidebar-cta-btn">
-                                Ask Us Directly
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                </aside>
-
-                <!-- ===== MAIN GRID ===== -->
-                <div class="products__main">
-
-                    <!-- Toolbar: search + count -->
-                    <div class="products__toolbar">
-                        <div class="products__search-wrap">
-                            <svg class="products__search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                            <input class="products__search" id="productSearch" type="search" placeholder="Search products…" aria-label="Search products">
-                        </div>
-                        <p class="products__count"><span id="productCount">25</span> products</p>
-                    </div>
-
-                    <div class="products__grid">
-
-                        <!-- AV & SCREENS -->
-                        <div class="product-item fade-up" data-category="av" data-name="led screen indoor">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--av"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">AV &amp; Screens</span>
-                                    <h3 class="product-card__title">LED Screen – Indoor</h3>
-                                    <p class="product-card__desc">High-brightness P3 indoor LED wall, any size</p>
-                                    <a href="product.html?id=led-indoor" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="av" data-name="led screen welcome arch">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--av-arch"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">AV &amp; Screens</span>
-                                    <h3 class="product-card__title">LED Screen Welcome Arch</h3>
-                                    <p class="product-card__desc">Curved LED arch display for grand entrances</p>
-                                    <a href="product.html?id=led-arch" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="av" data-name="sound system pa">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--sound"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">AV &amp; Screens</span>
-                                    <h3 class="product-card__title">Sound System</h3>
-                                    <p class="product-card__desc">Line-array PA system with engineer support</p>
-                                    <a href="product.html?id=sound-system" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="av" data-name="truss structure aluminium">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--truss"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">AV &amp; Screens</span>
-                                    <h3 class="product-card__title">Truss Structure</h3>
-                                    <p class="product-card__desc">Aluminium goal-post &amp; box truss, any span</p>
-                                    <a href="product.html?id=truss" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- LIGHTING -->
-                        <div class="product-item fade-up" data-category="lighting" data-name="full stage lighting package">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--lighting"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Lighting</span>
-                                    <h3 class="product-card__title">Full Stage Lighting Package</h3>
-                                    <p class="product-card__desc">Moving heads, wash lights &amp; full rig</p>
-                                    <a href="product.html?id=lighting-full" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="lighting" data-name="mood ambience lighting package">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--lighting-mood"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Lighting</span>
-                                    <h3 class="product-card__title">Mood &amp; Ambience Package</h3>
-                                    <p class="product-card__desc">Pin spots, fairy lights &amp; atmosphere</p>
-                                    <a href="product.html?id=lighting-mood" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="lighting" data-name="basic lighting package par beam">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--lighting-basic"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Lighting</span>
-                                    <h3 class="product-card__title">Basic Lighting Package</h3>
-                                    <p class="product-card__desc">PAR cans &amp; beam lights starter pack</p>
-                                    <a href="product.html?id=lighting-basic" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- STAGE & EFFECTS -->
-                        <div class="product-item fade-up" data-category="stage" data-name="backdrop wood printing media wall">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--backdrop"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Stage &amp; Effects</span>
-                                    <h3 class="product-card__title">Backdrop (Wood with Printing)</h3>
-                                    <p class="product-card__desc">Custom printed media wall backdrop</p>
-                                    <a href="product.html?id=backdrop" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="stage" data-name="rostrum podium lectern">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--rostrum"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Stage &amp; Effects</span>
-                                    <h3 class="product-card__title">Rostrum</h3>
-                                    <p class="product-card__desc">Branded podium for speeches &amp; talks</p>
-                                    <a href="product.html?id=rostrum" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="stage" data-name="cold spark machine pyrotechnics">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--cold-spark"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Stage &amp; Effects</span>
-                                    <h3 class="product-card__title">Cold Spark Machine</h3>
-                                    <p class="product-card__desc">Safe indoor cold spark fountain effect</p>
-                                    <a href="product.html?id=cold-spark" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="stage" data-name="launching gimmick product reveal">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--launching"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Stage &amp; Effects</span>
-                                    <h3 class="product-card__title">Launching Gimmick</h3>
-                                    <p class="product-card__desc">Product reveal &amp; button launch mechanism</p>
-                                    <a href="product.html?id=launching" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- EXHIBITION -->
-                        <div class="product-item fade-up" data-category="exhibition" data-name="booth 3d design service render">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--booth-3d"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Exhibition</span>
-                                    <h3 class="product-card__title">Booth 3D Design Service</h3>
-                                    <p class="product-card__desc">Photorealistic renders before you build</p>
-                                    <a href="product.html?id=booth-3d" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="exhibition" data-name="custom exhibition booth stand">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--booth-custom"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Exhibition</span>
-                                    <h3 class="product-card__title">Custom Exhibition Booth</h3>
-                                    <p class="product-card__desc">Modular or full-custom display stands</p>
-                                    <a href="product.html?id=booth-custom" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- PHOTO & VIDEO -->
-                        <div class="product-item fade-up" data-category="media" data-name="drone videography fpv aerial">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--drone"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Photo &amp; Video</span>
-                                    <h3 class="product-card__title">Drone Videography</h3>
-                                    <p class="product-card__desc">Licensed cinematic drone filming</p>
-                                    <a href="product.html?id=drone" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="media" data-name="event videography multi-cam video">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--video"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Photo &amp; Video</span>
-                                    <h3 class="product-card__title">Event Videography</h3>
-                                    <p class="product-card__desc">Multi-cam full-event video production</p>
-                                    <a href="product.html?id=videography" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="media" data-name="event photography professional">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--photo"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Photo &amp; Video</span>
-                                    <h3 class="product-card__title">Event Photography</h3>
-                                    <p class="product-card__desc">Professional event &amp; lifestyle photography</p>
-                                    <a href="product.html?id=photography" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- ENTERTAINMENT -->
-                        <div class="product-item fade-up" data-category="entertainment" data-name="cotton candy machine floss">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--cotton-candy"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Entertainment</span>
-                                    <h3 class="product-card__title">Cotton Candy Machine</h3>
-                                    <p class="product-card__desc">Sweet-spun carnival treat dispenser</p>
-                                    <a href="product.html?id=cotton-candy" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="entertainment" data-name="popcorn machine cart">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--popcorn"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Entertainment</span>
-                                    <h3 class="product-card__title">Popcorn Machine</h3>
-                                    <p class="product-card__desc">Commercial popcorn cart for any event</p>
-                                    <a href="product.html?id=popcorn" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- FURNITURE -->
-                        <div class="product-item fade-up" data-category="furniture" data-name="cocktail table high table bar">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--cocktail-table"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Furniture</span>
-                                    <h3 class="product-card__title">Cocktail Table (High Table)</h3>
-                                    <p class="product-card__desc">Elegant bar-height event tables</p>
-                                    <a href="product.html?id=cocktail-table" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="furniture" data-name="tiffany chair banquet clear">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--tiffany"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Furniture</span>
-                                    <h3 class="product-card__title">Tiffany Chair</h3>
-                                    <p class="product-card__desc">Clear or coloured banquet chairs</p>
-                                    <a href="product.html?id=tiffany-chair" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="furniture" data-name="lounge sofa set premium">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--sofa"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Furniture</span>
-                                    <h3 class="product-card__title">Lounge Sofa Set</h3>
-                                    <p class="product-card__desc">Premium L-shape &amp; 2-seater lounge sets</p>
-                                    <a href="product.html?id=lounge-sofa" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="furniture" data-name="steel barricade crowd control fence">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--barricade"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Furniture</span>
-                                    <h3 class="product-card__title">Steel Barricade</h3>
-                                    <p class="product-card__desc">Crowd-control fencing for any event</p>
-                                    <a href="product.html?id=barricade" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- DECORATION -->
-                        <div class="product-item fade-up" data-category="decor" data-name="custom welcome arch wood flower">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--arch"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Decoration</span>
-                                    <h3 class="product-card__title">Custom Welcome Arch (Wood)</h3>
-                                    <p class="product-card__desc">Branded flower or panel welcome arch</p>
-                                    <a href="product.html?id=welcome-arch" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="decor" data-name="balloon decoration column cluster">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--balloon"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Decoration</span>
-                                    <h3 class="product-card__title">Balloon Decoration</h3>
-                                    <p class="product-card__desc">Columns, arches &amp; custom clusters</p>
-                                    <a href="product.html?id=balloon" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="product-item fade-up" data-category="decor" data-name="neon sign led light letter">
-                            <div class="product-card">
-                                <div class="product-card__image product-card__image--neon"></div>
-                                <div class="product-card__body">
-                                    <span class="product-card__cat">Decoration</span>
-                                    <h3 class="product-card__title">Neon Sign</h3>
-                                    <p class="product-card__desc">Custom LED neon signs &amp; light-up letters</p>
-                                    <a href="product.html?id=neon-sign" class="product-card__btn">Ask for Quote</a>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div><!-- /.products__grid -->
-
-                    <p class="products__no-results" id="noResults" style="display:none">No products match your search.</p>
-
-                </div><!-- /.products__main -->
-
-            </div><!-- /.products__layout -->
-        </div>
-    </section>
-
-        <!-- ===== CTA ===== -->
-    <section class="cta" id="contact">
-        <div class="cta__glow"></div>
-        <div class="cta__container fade-up">
-            <p class="cta__eyebrow">Let's Work Together</p>
-            <h2 class="cta__title">Ready to Create Your<br>Next <em>Extraordinary</em> Event?</h2>
-            <p class="cta__sub">Based in Kota Kinabalu, Sabah &mdash; tell us about your project and we'll respond within 24 hours.</p>
-            <div class="cta__btns">
-                <a href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." class="btn btn--primary">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                    WhatsApp Us
-                </a>
-                <a href="contact.html" class="btn btn--secondary">Get a Quote</a>
+    </header>
+    <main id="main">
+        <section class="intro wrap">
+            <p class="eyebrow">Products</p>
+            <h1>Event equipment<span>.</span></h1>
+            <p>Browse equipment, exhibits and event services. Select an item to see specifications and request a quote for your dates.</p>
+        </section>
+        <section class="wrap catalogue" id="products" aria-label="Product catalogue">
+            <div class="catalogue-tools" id="catalogueTools" hidden>
+                <label class="catalogue-search">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+                    <input type="search" id="productSearch" placeholder="Search products" aria-label="Search products">
+                </label>
+                <select id="productCategory" aria-label="Product category">
+                    <option value="all">All categories</option>
+                </select>
+                <p id="productCount" role="status"></p>
             </div>
-            <div class="cta__info">
-                <span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Kota Kinabalu, Sabah
-                </span>
-                <span class="cta__sep">&middot;</span>
-                <span>+6018 902 3676</span>
-                <span class="cta__sep">&middot;</span>
-                <span>proeventexhibitworks@gmail.com</span>
+            <div class="product-grid" id="productGrid">
+                <noscript>
+                    <p>Enable JavaScript to see product details, or <a href="contact">contact our team</a> for availability.</p>
+                    <ul>
+                        <li>LED Screen – Indoor</li>
+                        <li>LED Screen Welcome Arch</li>
+                        <li>Sound System</li>
+                        <li>Truss Structure</li>
+                        <li>Full Stage Lighting Package</li>
+                        <li>Mood &amp; Ambience Package</li>
+                        <li>Basic Lighting Package</li>
+                        <li>Backdrop (Wood with Printing)</li>
+                        <li>Rostrum</li>
+                        <li>Cold Spark Machine</li>
+                        <li>Launching Gimmick</li>
+                        <li>Booth 3D Design Service</li>
+                        <li>Custom Exhibition Booth</li>
+                        <li>Drone Videography</li>
+                        <li>Event Videography</li>
+                        <li>Event Photography</li>
+                        <li>Cotton Candy Machine</li>
+                        <li>Popcorn Machine</li>
+                        <li>Cocktail Table (High Table)</li>
+                        <li>Tiffany Chair</li>
+                        <li>Lounge Sofa Set</li>
+                        <li>Steel Barricade</li>
+                        <li>Custom Welcome Arch (Wood)</li>
+                        <li>Balloon Decoration</li>
+                        <li>Neon Sign</li>
+                    </ul>
+                </noscript>
             </div>
-        </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
+            <div class="catalogue-empty" id="noResults" hidden>
+                <h2>No matching products</h2>
+                <p>Try another search or category.</p>
+                <button class="btn outline" type="button" id="clearFilters">Clear filters</button>
+            </div>
+        </section>
+        <section class="closing" id="contact">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Planning an event<span>?</span></h2>
+                    <p>Send us your date, venue and a brief outline of what you need.</p>
+                </div>
+                <div class="buttons"><a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a></div>
+            </div>
+        </section>
+    </main>
     <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__grid">
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo">
-                        <span class="footer__logo-name">Pro Event &amp; Exhibit Works</span>
-                    </a>
-                    <p class="footer__tagline">Creating Extraordinary Experiences</p>
-                    <p class="footer__desc">East Malaysia's premium event and exhibition agency — delivering creative solutions from Kota Kinabalu to the rest of East Malaysia.</p>
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-                    </div>
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a><p>Kota Kinabalu, Sabah, Malaysia</p></div>
+                <div class="footer-links">
+                    <a href="services">Services</a>
+                    <a href="portfolio">Portfolio</a>
+                    <a href="products">Products</a>
+                    <a href="about">About us</a>
+                    <a href="insights">Insights</a>
+                    <a href="faq">FAQ</a>
+                    <a href="contact">Contact us</a>
+                    <a href="privacy">Privacy notice</a>
                 </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Services</h4>
-                    <ul class="footer__links">
-                        <li><a href="services.html">Exhibition Booth Design</a></li>
-                        <li><a href="services.html">Trade Shows</a></li>
-                        <li><a href="services.html">Corporate Events</a></li>
-                        <li><a href="services.html">Conference Management</a></li>
-                        <li><a href="services.html">Stage Production</a></li>
-                        <li><a href="services.html">Product Launch</a></li>
-                        <li><a href="services.html">Brand Activation</a></li>
-                        <li><a href="services.html">Equipment Rental</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Company</h4>
-                    <ul class="footer__links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Contact</h4>
-                    <ul class="footer__contact-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Kota Kinabalu, Sabah</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.99v.93z"/></svg><a href="tel:+60189023676">+6018 902 3676</a></li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:proeventexhibitworks@gmail.com">proeventexhibitworks@gmail.com</a></li>
-                    </ul>
-                    <div class="footer__coverage">
-                        <span>Coverage Area</span>
-                        <p>Sabah &nbsp;&middot;&nbsp; Sarawak &nbsp;&middot;&nbsp; East Malaysia</p>
+                <div class="footer-contact">
+                    <a href="mailto:events@proeventexhibitworks.my">events@proeventexhibitworks.my</a>
+                    <a href="tel:+60183570998">018-357 0998</a>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener">Facebook <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <a href="https://www.instagram.com/proeventexhibitworks/" target="_blank" rel="noopener">Instagram <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
                     </div>
                 </div>
             </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Pro Event &amp; Exhibit Works. All rights reserved.</p>
-                <p>Kota Kinabalu, Sabah, Malaysia</p>
+            <div class="fine-print">
+                <span>© 2026 Pro Event &amp; Exhibit Works</span>
+                <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <a class="wa-float" href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.862L.057 23.5a.5.5 0 00.609.61l5.79-1.453A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.952 9.952 0 01-5.187-1.449l-.361-.216-3.762.944.998-3.662-.235-.375A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    </a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-
-    <script>
-        // Category filter
-        const catBtns = document.querySelectorAll('.cat-btn');
-        const prodItems = document.querySelectorAll('.product-item');
-        const countEl = document.getElementById('productCount');
-        const noResults = document.getElementById('noResults');
-        const searchInput = document.getElementById('productSearch');
-
-        let activeFilter = 'all';
-        let searchQuery = '';
-
-        function applyFilters() {
-            let visible = 0;
-            prodItems.forEach(item => {
-                const catMatch = activeFilter === 'all' || item.dataset.category === activeFilter;
-                const nameMatch = !searchQuery || item.dataset.name.includes(searchQuery);
-                const show = catMatch && nameMatch;
-                item.style.display = show ? '' : 'none';
-                if (show) visible++;
-            });
-            countEl.textContent = visible;
-            noResults.style.display = visible === 0 ? '' : 'none';
-        }
-
-        catBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                catBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                activeFilter = btn.dataset.filter;
-                applyFilters();
-            });
-        });
-
-        searchInput.addEventListener('input', () => {
-            searchQuery = searchInput.value.trim().toLowerCase();
-            applyFilters();
-        });
-    </script>
-    <script src="js/main.js"></script>
+    <script src="js/catalogue.js?v=ec10fec2"></script>
+    <script src="js/source.js?v=b38d000c"></script>
+    <script src="js/main.js?v=f22cdfae"></script>
 </body>
 </html>

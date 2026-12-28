@@ -4,43 +4,40 @@
     <meta charset="UTF-8">
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18476545759"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-18476545759');
+        // Preview traffic must stay out of the advertising reports.
+        if (['www.proeventexhibitworks.my', 'proeventexhibitworks.my'].includes(location.hostname)) {
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18476545759';
+            document.head.append(tag);
+        }
     </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Services by Pro Event & Exhibit Works — event management, grand launches, roadshows, brand activations, exhibition booth fabrication, AV & lighting, custom carpentry, printing, and logistics across East Malaysia.">
-    <meta name="author" content="Pro Event & Exhibit Works">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://proeventexhibition.my/services.html">
-
-    <!-- Open Graph -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Event Management &amp; Exhibition Services in Sabah | Pro Event &amp; Exhibit Works</title>
+    <meta name="description" content="Plan your event in Sabah with a Kota Kinabalu crew for booth design and installation, stage production, decoration, photo and video, printing and equipment rental.">
+    <meta name="author" content="Pro Event &amp; Exhibit Works">
+    <link rel="canonical" href="https://www.proeventexhibitworks.my/services">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pro Event & Exhibit Works">
-    <meta property="og:url" content="https://proeventexhibition.my/services.html">
-    <meta property="og:title" content="Event Management &amp; Exhibit Works | Pro Event &amp; Exhibit Works">
-    <meta property="og:description" content="Event management, grand launches, roadshows, brand activations, exhibition booth fabrication, AV &amp; lighting, custom carpentry, printing, and logistics across East Malaysia.">
-    <meta property="og:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <!-- Twitter Card -->
+    <meta property="og:site_name" content="Pro Event &amp; Exhibit Works">
+    <meta property="og:url" content="https://www.proeventexhibitworks.my/services">
+    <meta property="og:title" content="Event Management &amp; Exhibition Services in Sabah | Pro Event &amp; Exhibit Works">
+    <meta property="og:description" content="Plan your event in Sabah with a Kota Kinabalu crew for booth design and installation, stage production, decoration, photo and video, printing and equipment rental.">
+    <meta property="og:image" content="https://www.proeventexhibitworks.my/images/event-production-concept.jpg">
+    <meta property="og:image:alt" content="AI concept of an event technician at a production console facing a custom LED stage and exhibition pavilion">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Services | Pro Event & Exhibit Works">
-    <meta name="twitter:description" content="Exhibition booth design, corporate events, trade shows, conferences, stage production, brand activation, and more across East Malaysia.">
-    <meta name="twitter:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <title>Services | Pro Event & Exhibit Works</title>
-
-    <!-- Favicon -->
+    <meta name="twitter:title" content="Event Management &amp; Exhibition Services in Sabah | Pro Event &amp; Exhibit Works">
+    <meta name="twitter:description" content="Plan your event in Sabah with a Kota Kinabalu crew for booth design and installation, stage production, decoration, photo and video, printing and equipment rental.">
+    <meta name="twitter:image" content="https://www.proeventexhibitworks.my/images/event-production-concept.jpg">
+    <meta name="twitter:image:alt" content="AI concept of an event technician at a production console facing a custom LED stage and exhibition pavilion">
     <link rel="icon" type="image/png" href="logo/FAVICON.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- JSON-LD: Service -->
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=756ca479">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -49,8 +46,8 @@
       "provider": {
         "@type": "LocalBusiness",
         "name": "Pro Event & Exhibit Works",
-        "url": "https://proeventexhibition.my",
-        "telephone": "+60189023676",
+        "url": "https://www.proeventexhibitworks.my",
+        "telephone": "+60183570998",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Kota Kinabalu",
@@ -58,322 +55,239 @@
           "addressCountry": "MY"
         }
       },
-      "areaServed": ["Sabah", "Sarawak", "East Malaysia"],
+      "areaServed": [
+        "Sabah",
+        "Sarawak",
+        "East Malaysia"
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Event Services",
         "itemListElement": [
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Event Management"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Creative & Design"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Booth Design & Fabrication"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Event Carpentry & Custom Fabrication"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AV, Lighting & Stage Production"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Printing & Branding Solutions"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Event Rental"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Logistics, Installation & Manpower"}}
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event Management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Creative & Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Booth Design & Fabrication"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Booth Installation Only"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event Carpentry & Custom Fabrication"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event Decoration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AV, Lighting & Stage Production"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Photo & Video"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Printing & Branding Solutions"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event Rental"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Logistics, Installation & Manpower"
+            }
+          }
         ]
       }
     }
     </script>
 </head>
-<body>
-
-    <!-- ===== NAVIGATION ===== -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="index.html" class="nav__logo">
-                <span class="nav__logo-name">Pro Event &amp; Exhibit Works</span>
-            </a>
-            <ul class="nav__links">
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="services.html" class="nav__link nav__link--active">Services</a></li>
-                <li><a href="products.html" class="nav__link">Products</a></li>
-                <li><a href="portfolio.html" class="nav__link">Portfolio</a></li>
-                <li><a href="faq.html" class="nav__link">FAQ</a></li>
-                <li><a href="contact.html" class="nav__link">Contact Us</a></li>
-                <li><a href="contact.html" class="nav__link nav__link--cta">Get a Quote</a></li>
-            </ul>
-            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+<body class="services-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap masthead">
+            <a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a>
+            <nav id="navigation" aria-label="Main">
+                <a href="./">Home</a>
+                <a href="services" aria-current="page">Services</a>
+                <a href="portfolio">Portfolio</a>
+                <a href="products">Products</a>
+                <a href="about">About</a>
+                <a href="insights">Insights</a>
+                <a href="faq">FAQ</a>
+            </nav>
+            <a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="nav__mobile" id="mobileMenu">
-        <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">&#x2715;</button>
-        <ul>
-            <li><a href="about.html" class="nav__mobile-link">About</a></li>
-            <li><a href="services.html" class="nav__mobile-link nav__mobile-link--active">Services</a></li>
-            <li><a href="products.html" class="nav__mobile-link">Products</a></li>
-            <li><a href="portfolio.html" class="nav__mobile-link">Portfolio</a></li>
-            <li><a href="faq.html" class="nav__mobile-link">FAQ</a></li>
-            <li><a href="contact.html" class="nav__mobile-link">Contact Us</a></li>
-            <li><a href="contact.html" class="nav__mobile-link nav__mobile-link--cta">Get a Quote</a></li>
-        </ul>
-    </div>
-
-    <!-- ===== PAGE HERO ===== -->
-    <section class="page-hero">
-        <div class="page-hero__bg"><div class="page-hero__glow"></div></div>
-        <div class="page-hero__container">
-            <a href="/" class="page-hero__back">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polyline points="15 18 9 12 15 6"/></svg>
-                Home
-            </a>
-            <span class="page-hero__eyebrow">What We Do</span>
-            <h1 class="page-hero__title">Event Management &amp;<br><em class="page-hero__title-em">Exhibit Works</em></h1>
-            <p class="page-hero__sub">From grand launches, roadshows, and brand activations to exhibition booths and custom event structures — we manage every detail across East Malaysia.</p>
-        </div>
-    </section>
-
-    <!-- ===== SERVICES ===== -->
-    <section class="services" id="services">
-        <div class="services__container">
-            <div class="services__grid">
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
-                    <h3 class="service-card__title">Event Management</h3>
-                    <p class="service-card__desc">Full-scale event management and on-ground execution for grand launching ceremonies, roadshows, brand activations, gala dinners, corporate conferences, product launches, exhibitions, and more. We manage every detail so you can focus on what matters.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
-                    <h3 class="service-card__title">Creative &amp; Design</h3>
-                    <p class="service-card__desc">Creative concepts, 3D visualizations, exhibition booth design, stage design, branding, and graphic design that bring ideas to life and make your brand unforgettable.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-                    <h3 class="service-card__title">Booth Design &amp; Fabrication</h3>
-                    <p class="service-card__desc">Custom exhibition booths, modular display systems, retail displays, and bespoke exhibition structures designed and built to showcase your brand with impact and precision.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
-                    <h3 class="service-card__title">Event Carpentry &amp; Custom Fabrication</h3>
-                    <p class="service-card__desc">In-house fabrication of event structures including backdrops, arches, stages, kiosks, display counters, props, and custom-built installations crafted to your exact specifications.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></div>
-                    <h3 class="service-card__title">AV, Lighting &amp; Stage Production</h3>
-                    <p class="service-card__desc">Professional sound systems, LED screens, lighting, staging, and technical production for events of all sizes. We deliver world-class production values from setup to showtime.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
-                    <h3 class="service-card__title">Printing &amp; Branding Solutions</h3>
-                    <p class="service-card__desc">Large-format printing, banners, backdrops, signage, stickers, promotional materials, event graphics, and branding solutions that make your message impossible to miss.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 010 7.07"/><path d="M19.07 4.93a10 10 0 010 14.14"/></svg></div>
-                    <h3 class="service-card__title">Event Rental</h3>
-                    <p class="service-card__desc">Rental services for tents, canopies, furniture, staging, LED screens, lighting, sound systems, display equipment, and event accessories — delivered and set up on-site.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
-                <div class="service-card fade-up">
-                    <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
-                    <h3 class="service-card__title">Logistics, Installation &amp; Manpower</h3>
-                    <p class="service-card__desc">Reliable transportation, installation, dismantling, event crew, and on-site technical support to ensure every project is executed smoothly, safely, and professionally.</p>
-                    <a href="contact.html" class="service-card__link">Enquire Now &rarr;</a>
-                </div>
+    </header>
+    <main id="main">
+        <section class="intro wrap">
+            <p class="eyebrow">What we do</p>
+            <h1>Our services<span>.</span></h1>
+            <p>Bring us a full event brief or a single build. Our Kota Kinabalu team can develop a design with you or work from your agency’s drawings.</p>
+        </section>
+        <!-- Service links -->
+        <nav class="service-paths wrap" aria-label="Featured services">
+            <a href="exhibition-booth-contractor-kota-kinabalu">Exhibition booths <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <a href="corporate-events-kota-kinabalu">Corporate events <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <a href="led-screen-rental-sabah">LED screen rental <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        </nav>
+        <!-- End service links -->
+        <section class="wrap split content" id="services" aria-label="Services">
+            <img class="service-photo" src="images/event-production-concept.jpg" width="1536" height="1024" alt="AI concept of an event technician at a production console facing a custom LED stage and exhibition pavilion">
+            <div class="list">
+                <details name="service">
+                    <summary><span class="number">01</span>Event Management</summary>
+                    <div><p>Corporate dinners, conferences, launches and roadshows. We plan the programme, guest arrivals and vendor schedule, then run the event on site.</p><a class="service-detail" href="corporate-events-kota-kinabalu">Corporate events <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="text-link" href="contact?service=Event%20Management">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="service-guide" href="event-management-company-kota-kinabalu">Choosing an event team</a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">02</span>Booth Design &amp; Fabrication</summary>
+                    <div><p>We design and build your stand from a brief or agency drawings. Your quote lists the counters, graphics and lighting you choose. Our crew installs and dismantles the stand.</p><a class="service-detail" href="exhibition-booth-contractor-kota-kinabalu">Exhibition booths <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="text-link" href="contact?service=Booth%20Design%20%26%20Fabrication">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="service-guide" href="exhibition-booth-cost-sabah">Booth budget guide</a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">03</span>AV, Lighting &amp; Stage Production</summary>
+                    <div><p>We plan the stage layout, coordinate sound, lighting and LED screens with technical partners, and rehearse cues with your presenters.</p><a class="service-detail" href="led-screen-rental-sabah">LED screen rental <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="text-link" href="contact?service=AV%2C%20Lighting%20%26%20Stage%20Production">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a> <a class="service-guide" href="led-screen-rental-kota-kinabalu">LED screen rental guide</a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">04</span>Creative &amp; Design</summary>
+                    <div><p>Our designers develop the event identity and adapt it for invitations, screen graphics, signage and 3D previews.</p><a class="text-link" href="contact?service=Creative%20%26%20Design">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">05</span>Event Carpentry &amp; Custom Fabrication</summary>
+                    <div><p>Our workshop builds entrance arches, backdrops, product displays and counters to fit your venue and floor plan.</p><a class="text-link" href="contact?service=Event%20Carpentry%20%26%20Custom%20Fabrication">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">06</span>Booth Installation Only</summary>
+                    <div><p>If your agency supplies the booth, our local crew can assemble it at the venue and dismantle it after the show. Send the assembly drawings and your move-in and move-out times.</p><a class="text-link" href="contact?service=Booth%20Installation%20Only">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">07</span>Photo &amp; Video</summary>
+                    <div><p>We photograph and film conferences, launches and roadshows. Share the programme and the moments you want us to capture, from the opening speech to the team photo.</p><a class="text-link" href="contact?service=Photo%20%26%20Video">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">08</span>Event Decoration</summary>
+                    <div><p>We style entrances and photo spots with balloon arches, floral arrangements and festive displays. Send a venue photo, the space available and your preferred colours.</p><a class="text-link" href="contact?service=Event%20Decoration">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">09</span>Printing &amp; Branding Solutions</summary>
+                    <div><p>We prepare artwork for print, produce banners, buntings and directional signs, and coordinate installation on site.</p><a class="text-link" href="contact?service=Printing%20%26%20Branding%20Solutions">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">10</span>Event Rental</summary>
+                    <div><p>Choose the furniture, display equipment, staging and lighting your space needs. We confirm quantities and availability for your dates.</p><a class="text-link" href="contact?service=Event%20Rental">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
+                <details name="service">
+                    <summary><span class="number">11</span>Logistics, Installation &amp; Manpower</summary>
+                    <div><p>We coordinate venue access, transport, crew calls, setup and collection around your move-in and move-out times.</p><a class="text-link" href="contact?service=Logistics%2C%20Installation%20%26%20Manpower">Request a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+                </details>
             </div>
-        </div>
-    </section>
-
-    <!-- ===== WORKING PROCESS ===== -->
-    <section class="svc-process">
-        <div class="svc-process__container">
-
-            <!-- Left: Steps -->
-            <div class="svc-process__left fade-up">
-                <span class="section-eyebrow">How It Works</span>
-                <h2 class="svc-process__title">Our Working<br>Process</h2>
-
-                <div class="svc-process__steps">
-                    <div class="svc-process__step">
-                        <span class="svc-process__num">01</span>
-                        <div class="svc-process__body">
-                            <h3>Project Discussion</h3>
-                            <p>We start by understanding your brand, goals, and event needs to create a strategic and impactful concept tailored to your vision.</p>
-                        </div>
-                    </div>
-                    <div class="svc-process__step">
-                        <span class="svc-process__num">02</span>
-                        <div class="svc-process__body">
-                            <h3>Design &amp; Production</h3>
-                            <p>Our team designs a stunning 3D concept and crafts your booth or event setup with high-quality materials for a standout presence.</p>
-                        </div>
-                    </div>
-                    <div class="svc-process__step">
-                        <span class="svc-process__num">03</span>
-                        <div class="svc-process__body">
-                            <h3>Installation &amp; Delivery</h3>
-                            <p>We handle delivery, on-site setup, event day support, and full dismantling — ensuring a hassle-free experience from start to finish.</p>
-                        </div>
-                    </div>
+        </section>
+        <section class="wash" id="process">
+            <div class="wrap section">
+                <p class="eyebrow">Our process</p>
+                <h2>From brief to show day<span>.</span></h2>
+                <div class="steps">
+                    <article>
+                        <h3>Tell us about the space</h3>
+                        <p>Send the date, venue and budget range. A floor plan helps us check booth access. For events, tell us how many guests to expect.</p>
+                    </article>
+                    <article>
+                        <h3>Review the plan</h3>
+                        <p>We agree on the scope, layout, cost and schedule. For booths and stages, you can review a 3D preview before we build.</p>
+                    </article>
+                    <article>
+                        <h3>Set up and run the show</h3>
+                        <p>We arrange deliveries, install the build and brief the crew. When the show ends, we dismantle and clear the site.</p>
+                    </article>
                 </div>
+                <a class="text-link browse" href="products">Browse equipment <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
             </div>
-
-            <!-- Right: Photo mosaic -->
-            <div class="svc-process__photos fade-up">
-                <div class="svc-process__photo svc-process__photo--1"></div>
-                <div class="svc-process__photo svc-process__photo--2"></div>
-                <div class="svc-process__photo svc-process__photo--3"></div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ===== EXPERTISE ===== -->
-    <section class="svc-expertise">
-        <div class="svc-expertise__photo fade-up"></div>
-        <div class="svc-expertise__content fade-up">
-            <span class="section-eyebrow">What We Do Best</span>
-            <h2 class="svc-expertise__title">Proven Strengths,<br>Real Results</h2>
-            <p class="svc-expertise__desc">Built over a decade of delivering events and exhibitions across East Malaysia, our capabilities are honed through real projects — from intimate corporate functions to large-scale trade shows.</p>
-
-            <div class="svc-expertise__bars">
-
-                <div class="svc-expertise__bar-item">
-                    <div class="svc-expertise__bar-header">
-                        <span>Exhibition Booth Design &amp; Build</span>
-                        <span class="svc-expertise__pct">95%</span>
-                    </div>
-                    <div class="svc-expertise__track">
-                        <div class="svc-expertise__fill" data-width="95"></div>
-                    </div>
+        </section>
+        <section class="closing" id="contact">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Planning an event<span>?</span></h2>
+                    <p>Send us your date, venue and a brief outline of what you need.</p>
                 </div>
-
-                <div class="svc-expertise__bar-item">
-                    <div class="svc-expertise__bar-header">
-                        <span>Corporate Event Management</span>
-                        <span class="svc-expertise__pct">90%</span>
-                    </div>
-                    <div class="svc-expertise__track">
-                        <div class="svc-expertise__fill" data-width="90"></div>
-                    </div>
-                </div>
-
-                <div class="svc-expertise__bar-item">
-                    <div class="svc-expertise__bar-header">
-                        <span>Stage, AV &amp; Lighting Production</span>
-                        <span class="svc-expertise__pct">88%</span>
-                    </div>
-                    <div class="svc-expertise__track">
-                        <div class="svc-expertise__fill" data-width="88"></div>
-                    </div>
-                </div>
-
-                <div class="svc-expertise__bar-item">
-                    <div class="svc-expertise__bar-header">
-                        <span>Brand Activation &amp; Roadshows</span>
-                        <span class="svc-expertise__pct">85%</span>
-                    </div>
-                    <div class="svc-expertise__track">
-                        <div class="svc-expertise__fill" data-width="85"></div>
-                    </div>
-                </div>
-
+                <div class="buttons"><a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a></div>
             </div>
-        </div>
-    </section>
-
-        <!-- ===== CTA ===== -->
-    <section class="cta" id="contact">
-        <div class="cta__glow"></div>
-        <div class="cta__container fade-up">
-            <p class="cta__eyebrow">Let's Work Together</p>
-            <h2 class="cta__title">Ready to Create Your<br>Next <em>Extraordinary</em> Event?</h2>
-            <p class="cta__sub">Based in Kota Kinabalu, Sabah &mdash; tell us about your project and we'll respond within 24 hours.</p>
-            <div class="cta__btns">
-                <a href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." class="btn btn--primary">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                    WhatsApp Us
-                </a>
-                <a href="contact.html" class="btn btn--secondary">Get a Quote</a>
-            </div>
-            <div class="cta__info">
-                <span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Kota Kinabalu, Sabah
-                </span>
-                <span class="cta__sep">&middot;</span>
-                <span>+6018 902 3676</span>
-                <span class="cta__sep">&middot;</span>
-                <span>proeventexhibitworks@gmail.com</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
+        </section>
+    </main>
     <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__grid">
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo">
-                        <span class="footer__logo-name">Pro Event &amp; Exhibit Works</span>
-                    </a>
-                    <p class="footer__tagline">Creating Extraordinary Experiences</p>
-                    <p class="footer__desc">East Malaysia's premium event and exhibition agency — delivering creative solutions from Kota Kinabalu to the rest of East Malaysia.</p>
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-                    </div>
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a><p>Kota Kinabalu, Sabah, Malaysia</p></div>
+                <div class="footer-links">
+                    <a href="services">Services</a>
+                    <a href="portfolio">Portfolio</a>
+                    <a href="products">Products</a>
+                    <a href="about">About us</a>
+                    <a href="insights">Insights</a>
+                    <a href="faq">FAQ</a>
+                    <a href="contact">Contact us</a>
+                    <a href="privacy">Privacy notice</a>
                 </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Services</h4>
-                    <ul class="footer__links">
-                        <li><a href="services.html">Event Management</a></li>
-                        <li><a href="services.html">Creative &amp; Design</a></li>
-                        <li><a href="services.html">Booth Design &amp; Fabrication</a></li>
-                        <li><a href="services.html">AV, Lighting &amp; Stage Production</a></li>
-                        <li><a href="services.html">Printing &amp; Branding Solutions</a></li>
-                        <li><a href="services.html">Event Rental</a></li>
-                        <li><a href="services.html">Custom Fabrication</a></li>
-                        <li><a href="services.html">Logistics &amp; Manpower</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Company</h4>
-                    <ul class="footer__links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Contact</h4>
-                    <ul class="footer__contact-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Kota Kinabalu, Sabah</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.99v.93z"/></svg><a href="tel:+60189023676">+6018 902 3676</a></li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:proeventexhibitworks@gmail.com">proeventexhibitworks@gmail.com</a></li>
-                    </ul>
-                    <div class="footer__coverage">
-                        <span>Coverage Area</span>
-                        <p>Sabah &nbsp;&middot;&nbsp; Sarawak &nbsp;&middot;&nbsp; East Malaysia</p>
+                <div class="footer-contact">
+                    <a href="mailto:events@proeventexhibitworks.my">events@proeventexhibitworks.my</a>
+                    <a href="tel:+60183570998">018-357 0998</a>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener">Facebook <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <a href="https://www.instagram.com/proeventexhibitworks/" target="_blank" rel="noopener">Instagram <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
                     </div>
                 </div>
             </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Pro Event &amp; Exhibit Works. All rights reserved.</p>
-                <p>Kota Kinabalu, Sabah, Malaysia</p>
+            <div class="fine-print">
+                <span>© 2026 Pro Event &amp; Exhibit Works</span>
+                <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <a class="wa-float" href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.862L.057 23.5a.5.5 0 00.609.61l5.79-1.453A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.952 9.952 0 01-5.187-1.449l-.361-.216-3.762.944.998-3.662-.235-.375A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    </a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-
-    <script src="js/main.js"></script>
+    <script src="js/source.js?v=b38d000c"></script>
+    <script src="js/main.js?v=f22cdfae"></script>
 </body>
 </html>

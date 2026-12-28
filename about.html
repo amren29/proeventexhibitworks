@@ -4,56 +4,51 @@
     <meta charset="UTF-8">
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18476545759"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-18476545759');
+        // Preview traffic must stay out of the advertising reports.
+        if (['www.proeventexhibitworks.my', 'proeventexhibitworks.my'].includes(location.hostname)) {
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18476545759';
+            document.head.append(tag);
+        }
     </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Pro Event & Exhibit Works — East Malaysia's event management and exhibit works specialist. Over 10 years of delivering grand launches, roadshows, brand activations, exhibitions, and more across Sabah and Sarawak.">
-    <meta name="author" content="Pro Event & Exhibit Works">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://proeventexhibition.my/about.html">
-
-    <!-- Open Graph -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Our Kota Kinabalu Team | Pro Event &amp; Exhibit Works</title>
+    <meta name="description" content="Meet Pro Event &amp; Exhibit Works, an event management and exhibition booth fabrication team based in Kota Kinabalu, Sabah.">
+    <meta name="author" content="Pro Event &amp; Exhibit Works">
+    <link rel="canonical" href="https://www.proeventexhibitworks.my/about">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pro Event & Exhibit Works">
-    <meta property="og:url" content="https://proeventexhibition.my/about.html">
-    <meta property="og:title" content="About Us | Pro Event &amp; Exhibit Works">
-    <meta property="og:description" content="Over 10 years of building, fabricating, and producing extraordinary exhibitions and events across Sabah and Sarawak, East Malaysia.">
-    <meta property="og:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <!-- Twitter Card -->
+    <meta property="og:site_name" content="Pro Event &amp; Exhibit Works">
+    <meta property="og:url" content="https://www.proeventexhibitworks.my/about">
+    <meta property="og:title" content="About Our Kota Kinabalu Team | Pro Event &amp; Exhibit Works">
+    <meta property="og:description" content="Meet Pro Event &amp; Exhibit Works, an event management and exhibition booth fabrication team based in Kota Kinabalu, Sabah.">
+    <meta property="og:image" content="https://www.proeventexhibitworks.my/images/projects/crew.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About Us | Pro Event & Exhibit Works">
-    <meta name="twitter:description" content="East Malaysia's trusted event and exhibition agency based in Kota Kinabalu, Sabah. Over 10 years creating extraordinary experiences.">
-    <meta name="twitter:image" content="https://proeventexhibition.my/logo/LOGO COMPANY.png">
-
-    <title>About Us | Pro Event & Exhibit Works</title>
-
-    <!-- Favicon -->
+    <meta name="twitter:title" content="About Our Kota Kinabalu Team | Pro Event &amp; Exhibit Works">
+    <meta name="twitter:description" content="Meet Pro Event &amp; Exhibit Works, an event management and exhibition booth fabrication team based in Kota Kinabalu, Sabah.">
+    <meta name="twitter:image" content="https://www.proeventexhibitworks.my/images/projects/crew.jpg">
     <link rel="icon" type="image/png" href="logo/FAVICON.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- JSON-LD: AboutPage -->
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=756ca479">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "AboutPage",
       "name": "About Pro Event & Exhibit Works",
-      "url": "https://proeventexhibition.my/about.html",
-      "description": "Learn about Pro Event & Exhibit Works — East Malaysia's trusted event and exhibition agency based in Kota Kinabalu, Sabah.",
+      "url": "https://www.proeventexhibitworks.my/about",
+      "description": "Meet Pro Event & Exhibit Works, an event management and exhibition booth fabrication team based in Kota Kinabalu, Sabah.",
       "mainEntity": {
         "@type": "Organization",
         "name": "Pro Event & Exhibit Works",
-        "url": "https://proeventexhibition.my",
-        "telephone": "+60189023676",
-        "email": "proeventexhibitworks@gmail.com",
+        "url": "https://www.proeventexhibitworks.my",
+        "telephone": "+60183570998",
+        "email": "events@proeventexhibitworks.my",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Kota Kinabalu",
@@ -64,326 +59,168 @@
     }
     </script>
 </head>
-<body>
-
-    <!-- ===== NAVIGATION ===== -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="index.html" class="nav__logo">
-                <span class="nav__logo-name">Pro Event &amp; Exhibit Works</span>
-            </a>
-            <ul class="nav__links">
-                <li><a href="about.html" class="nav__link nav__link--active">About</a></li>
-                <li><a href="services.html" class="nav__link">Services</a></li>
-                <li><a href="products.html" class="nav__link">Products</a></li>
-                <li><a href="portfolio.html" class="nav__link">Portfolio</a></li>
-                <li><a href="faq.html" class="nav__link">FAQ</a></li>
-                <li><a href="contact.html" class="nav__link">Contact Us</a></li>
-                <li><a href="contact.html" class="nav__link nav__link--cta">Get a Quote</a></li>
-            </ul>
-            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+<body class="about-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap masthead">
+            <a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a>
+            <nav id="navigation" aria-label="Main">
+                <a href="./">Home</a>
+                <a href="services">Services</a>
+                <a href="portfolio">Portfolio</a>
+                <a href="products">Products</a>
+                <a href="about" aria-current="page">About</a>
+                <a href="insights">Insights</a>
+                <a href="faq">FAQ</a>
+            </nav>
+            <a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="nav__mobile" id="mobileMenu">
-        <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">&#x2715;</button>
-        <ul>
-            <li><a href="about.html" class="nav__mobile-link nav__mobile-link--active">About</a></li>
-            <li><a href="services.html" class="nav__mobile-link">Services</a></li>
-            <li><a href="products.html" class="nav__mobile-link">Products</a></li>
-            <li><a href="portfolio.html" class="nav__mobile-link">Portfolio</a></li>
-            <li><a href="faq.html" class="nav__mobile-link">FAQ</a></li>
-            <li><a href="contact.html" class="nav__mobile-link">Contact Us</a></li>
-            <li><a href="contact.html" class="nav__mobile-link nav__mobile-link--cta">Get a Quote</a></li>
-        </ul>
-    </div>
-
-    <!-- ===== PAGE HERO ===== -->
-    <section class="page-hero">
-        <div class="page-hero__bg"><div class="page-hero__glow"></div></div>
-        <div class="page-hero__container">
-            <a href="/" class="page-hero__back">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polyline points="15 18 9 12 15 6"/></svg>
-                Home
-            </a>
-            <span class="page-hero__eyebrow">About Us</span>
-            <h1 class="page-hero__title">Built on Passion.<br><em class="page-hero__title-em">Driven by Excellence.</em></h1>
-            <p class="page-hero__sub">East Malaysia's trusted event management and exhibition specialist — delivering grand launches, roadshows, brand activations, exhibitions, and more from Kota Kinabalu, Sabah.</p>
-        </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section class="about" id="about">
-        <div class="about__container">
-            <div class="about__image-col fade-up">
-                <div class="about__image">
-                    
-                </div>
-                <div class="about__image-tag">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <span>Serving Sabah &amp; Sarawak</span>
+    </header>
+    <main id="main">
+        <section class="intro wrap">
+            <p class="eyebrow">About us</p>
+            <h1>Pro Event &amp; Exhibit Works<span>.</span></h1>
+            <p>We’re a team of event planners, designers and builders in Kota Kinabalu, Sabah. We work with brands, organisers and agencies across East Malaysia.</p>
+        </section>
+        <section class="wrap feature content" id="about">
+            <img src="images/projects/crew.jpg" alt="The Pro Event team together at The Playground KK">
+            <div class="detail">
+                <h2>Our team in Sabah<span>.</span></h2>
+                <p>At our workshop, we turn floor plans into exhibition stands, retail displays and stage sets. At the venue, our crew handles delivery, installation and dismantling.</p>
+                <p>For live events, our planners coordinate the programme, suppliers and guest arrivals. We work with technical partners on lighting, sound and screens.</p>
+                <div class="buttons about-links">
+                    <a class="text-link" href="services">Explore our services <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                    <a class="text-link" href="./#behind-the-scenes">Behind the scenes <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
                 </div>
             </div>
-            <div class="about__content fade-up">
-                <span class="section-eyebrow">Who We Are</span>
-                <h2 class="section-title">Built to Produce.<br>Made to Impress.</h2>
-                <p class="about__text"><strong>Pro Event &amp; Exhibit Works</strong> is a one-stop event solutions provider, bringing together expertise in event management, exhibition solutions, and custom fabrication under one trusted brand. We help businesses, government agencies, organizations, and brands create impactful events through creative design, quality craftsmanship, and professional execution.</p>
-                <p class="about__text">With years of industry experience, we provide comprehensive services that cover every stage of an event — from concept development, creative design, and fabrication to installation, technical support, and dismantling. Our team is committed to delivering reliable, innovative, and cost-effective solutions that meet the highest standards of quality.</p>
-                <p class="about__text">Whether it's an exhibition, corporate event, conference, roadshow, product launch, brand activation, or promotional campaign, we work closely with our clients to transform ideas into memorable experiences. At Pro Event &amp; Exhibit Works, we don't just build event structures — we build experiences that leave lasting impressions.</p>
-                <div class="about__stats">
-                    <div class="about__stat">
-                        <span class="about__stat-num">500<span class="about__stat-plus">+</span></span>
-                        <span class="about__stat-label">Projects</span>
-                    </div>
-                    <div class="about__stat-divider"></div>
-                    <div class="about__stat">
-                        <span class="about__stat-num">200<span class="about__stat-plus">+</span></span>
-                        <span class="about__stat-label">Clients</span>
-                    </div>
-                    <div class="about__stat-divider"></div>
-                    <div class="about__stat">
-                        <span class="about__stat-num">10<span class="about__stat-plus">+</span></span>
-                        <span class="about__stat-label">Years</span>
-                    </div>
+        </section>
+        <section class="wash" id="why-us" aria-labelledby="why-heading">
+            <div class="wrap section reasons">
+                <div>
+                    <p class="eyebrow">Working with Pro Event</p>
+                    <h2 id="why-heading">Why choose us<span>?</span></h2>
+                    <ul class="reasons-list">
+                        <li>
+                            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h12l6 6v20H7zM19 3v7h6M12 15h8m-8 5h8m-8 5h4"/></svg>
+                            <div><h3>Clear, itemised quotes</h3><p>See what your quote covers and which extras you can add to suit your budget.</p></div>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 12 6.5v13L16 29 4 22.5v-13L16 3Zm0 26V16m12-6.5L16 16 4 9.5M10 6.25l12 6.5"/></svg>
+                            <div><h3>3D previews before fabrication</h3><p>Review your booth or stage layout in 3D and request changes before our workshop starts building.</p></div>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26 13c0 7-10 16-10 16S6 20 6 13a10 10 0 1 1 20 0Z"/><circle cx="16" cy="13" r="3.5"/></svg>
+                            <div><h3>Local support in Sabah</h3><p>Our Kota Kinabalu crew coordinates access with your venue and handles installation and dismantling.</p></div>
+                        </li>
+                    </ul>
                 </div>
-                <a href="contact.html" class="btn btn--primary" style="margin-top:8px;">Work With Us</a>
+                <section class="certificates" id="certifications" aria-labelledby="certificates-heading">
+                    <div class="certificate-heading">
+                        <h2 id="certificates-heading">Our certificates<span>.</span></h2>
+                        <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+                            <path d="M21 35H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h36a2 2 0 0 1 2 2v12M12 15h24M12 22h10M12 29h5"/>
+                            <circle cx="34" cy="28" r="7"/><path d="m29 33-2 11 7-4 7 4-2-11"/>
+                        </svg>
+                    </div>
+                    <ul class="certificate-list">
+                        <li>MOF</li>
+                        <li>PUKONSA</li>
+                        <li>Bumiputera Negeri Sabah</li>
+                    </ul>
+                </section>
             </div>
-        </div>
-    </section>
-
-    <!-- ===== CERTIFICATIONS ===== -->
-    <section class="certs" id="certifications">
-        <div class="certs__container">
-            <div class="certs__header fade-up">
-                <span class="section-eyebrow">Certified &amp; Registered</span>
-                <h2 class="section-title">Recognised. Accredited.<br><em>Trusted.</em></h2>
-                <p class="section-subtitle">Our credentials reflect our commitment to quality, compliance, and professionalism across every project we deliver.</p>
-            </div>
-            <div class="certs__grid">
-
-                <div class="cert-card fade-up">
-                    <div class="cert-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                    </div>
-                    <span class="cert-card__acronym">MOF</span>
-                    <span class="cert-card__name">Ministry of Finance</span>
-                    <span class="cert-card__label">Registered Supplier &amp; Contractor under Kementerian Kewangan Malaysia</span>
-                </div>
-
-                <div class="cert-card fade-up">
-                    <div class="cert-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
-                    </div>
-                    <span class="cert-card__acronym">PUKONSA</span>
-                    <span class="cert-card__name">Persatuan Kontraktor Nasional</span>
-                    <span class="cert-card__label">Registered member of the National Contractors Association of Malaysia</span>
-                </div>
-
-                <div class="cert-card fade-up">
-                    <div class="cert-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    </div>
-                    <span class="cert-card__acronym">CIDB</span>
-                    <span class="cert-card__name">Construction Industry Development Board</span>
-                    <span class="cert-card__label">Registered contractor under CIDB Malaysia for exhibition &amp; event construction</span>
-                </div>
-
-                <div class="cert-card fade-up">
-                    <div class="cert-card__icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="26" height="26"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    </div>
-                    <span class="cert-card__acronym">CED</span>
-                    <span class="cert-card__name">Certified Event Designer</span>
-                    <span class="cert-card__label">Internationally recognised certification in professional event design &amp; production</span>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== WHY US ===== -->
-    <section class="why-about" id="why">
-        <div class="why-about__container">
-
-            <div class="why-about__header fade-up">
-                <span class="section-eyebrow">Why Choose Us</span>
-                <h2 class="section-title">Why Clients Choose<br>Pro Event &amp; Exhibit Works</h2>
-                <p class="section-subtitle">We've built our reputation on delivering more than just events — we deliver confidence, creativity, and results.</p>
-            </div>
-
-            <div class="why-about__grid">
-
-                <div class="why-about__item fade-up">
-                    <span class="why-about__num">01</span>
-                    <div class="why-about__body">
-                        <h3 class="why-about__title">One-Stop Event Management Solutions</h3>
-                        <p class="why-about__desc">From the first brief to the final teardown — concept, design, fabrication, logistics, on-site setup, and post-event removal. One group. Zero gaps.</p>
-                    </div>
-                </div>
-
-                <div class="why-about__item fade-up">
-                    <span class="why-about__num">02</span>
-                    <div class="why-about__body">
-                        <h3 class="why-about__title">Experienced &amp; Professional Team</h3>
-                        <p class="why-about__desc">We've completed 500+ projects across Sabah, Sarawak, and beyond. Our team knows East Malaysia's event landscape inside out.</p>
-                    </div>
-                </div>
-
-                <div class="why-about__item fade-up">
-                    <span class="why-about__num">03</span>
-                    <div class="why-about__body">
-                        <h3 class="why-about__title">In-House Fabrication Workshop</h3>
-                        <p class="why-about__desc">Our own fabrication workshop means faster turnaround, tighter quality control, and cost-effective custom builds — from backdrops and stages to booths and props.</p>
-                    </div>
-                </div>
-
-                <div class="why-about__item fade-up">
-                    <span class="why-about__num">04</span>
-                    <div class="why-about__body">
-                        <h3 class="why-about__title">Creative &amp; Custom Designs</h3>
-                        <p class="why-about__desc">No cookie-cutter solutions. Every proposal starts from scratch — aligned to your brand, audience, budget, and goals. You approve before we build.</p>
-                    </div>
-                </div>
-
-                <div class="why-about__item fade-up">
-                    <span class="why-about__num">05</span>
-                    <div class="why-about__body">
-                        <h3 class="why-about__title">Reliable Installation &amp; Dismantling</h3>
-                        <p class="why-about__desc">Event deadlines are non-negotiable. Our experienced crew handles setup and teardown with precision — so nothing is left to chance on the day that counts.</p>
-                    </div>
-                </div>
-
-                <div class="why-about__item fade-up">
-                    <span class="why-about__num">06</span>
-                    <div class="why-about__body">
-                        <h3 class="why-about__title">Nationwide Project Support</h3>
-                        <p class="why-about__desc">We support projects across East Malaysia and beyond — government agencies, GLCs, universities, hospitality groups, and private companies trust us to represent their brand.</p>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="why-about__bar fade-up">
-                <div class="why-about__stat">
-                    <strong>500+</strong>
-                    <span>Projects Completed</span>
-                </div>
-                <div class="why-about__divider"></div>
-                <div class="why-about__stat">
-                    <strong>200+</strong>
-                    <span>Happy Clients</span>
-                </div>
-                <div class="why-about__divider"></div>
-                <div class="why-about__stat">
-                    <strong>10+</strong>
-                    <span>Years in East Malaysia</span>
-                </div>
-                <div class="why-about__divider"></div>
-                <div class="why-about__stat">
-                    <strong>24h</strong>
-                    <span>Response Guarantee</span>
+        </section>
+        <section class="partners" id="clients" aria-label="Our clients">
+            <div class="wrap">
+                <p>Trusted by</p>
+                <div class="logos">
+                    <img src="client%20logo/PETRONAS_Logo_(2013).png" alt="PETRONAS" class="petronas">
+                    <img src="client%20logo/maxis-logo.jpg" alt="Maxis" class="maxis">
+                    <img src="client%20logo/Malaysia_Airports_Logo.svg" alt="Malaysia Airports" class="airports">
+                    <img src="client%20logo/gamuda%20land.jpg" alt="Gamuda Land" class="gamuda">
+                    <img src="client%20logo/Media_Prima_logo.svg" alt="Media Prima" class="media-prima">
+                    <img src="client%20logo/watson.jpg" alt="Watsons" class="watsons">
                 </div>
             </div>
-
-        </div>
-    </section>
-
-        <!-- ===== CTA ===== -->
-    <section class="cta" id="contact">
-        <div class="cta__glow"></div>
-        <div class="cta__container fade-up">
-            <p class="cta__eyebrow">Let's Work Together</p>
-            <h2 class="cta__title">Ready to Create Your<br>Next <em>Extraordinary</em> Event?</h2>
-            <p class="cta__sub">Based in Kota Kinabalu, Sabah &mdash; tell us about your project and we'll respond within 24 hours.</p>
-            <div class="cta__btns">
-                <a href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." class="btn btn--primary">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                    WhatsApp Us
-                </a>
-                <a href="contact.html" class="btn btn--secondary">Get a Quote</a>
+        </section>
+        <section class="reviews section wrap" id="testimonials" aria-labelledby="reviews-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Selected Google reviews</p>
+                    <h2 id="reviews-heading">What clients say<span>.</span></h2>
+                </div>
+                <a href="https://www.google.com/search?q=Pro+Event+%26+Exhibit+Works&amp;kgmid=/g/11z37yg0w5#lrd=0x890d8dfb53670f9f:0x41c54a68310e2e41,1,,,," target="_blank" rel="noopener" class="text-link">Read all reviews on Google <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
             </div>
-            <div class="cta__info">
-                <span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Kota Kinabalu, Sabah
-                </span>
-                <span class="cta__sep">&middot;</span>
-                <span>+6018 902 3676</span>
-                <span class="cta__sep">&middot;</span>
-                <span>proeventexhibitworks@gmail.com</span>
+            <div class="review-grid">
+                <figure class="featured-review">
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“The team was responsive and ensured everything ran smoothly. Highly recommended for anyone looking for event solutions in Sabah.”</blockquote>
+                    <figcaption>Yasindra Indra</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“The service was fast, professional, and reliable. The staff were very helpful, friendly, and willing to answer all my questions.”</blockquote>
+                    <figcaption>Wan Akmal</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“Highly recommended. Thank you for managing our event. We will definitely use your services again in the future.”</blockquote>
+                    <figcaption>Nabilah Zulkifli</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“Excellent experience!!! Don't need to worry.”</blockquote>
+                    <figcaption>Jeslee Osmond Jeris</figcaption>
+                </figure>
+                <figure>
+                    <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                    <blockquote>“Excellent work!!!”</blockquote>
+                    <figcaption>Aina Ainatul</figcaption>
+                </figure>
             </div>
-        </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
+        </section>
+        <section class="closing" id="contact">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Planning an event<span>?</span></h2>
+                    <p>Send us your date, venue and a brief outline of what you need.</p>
+                </div>
+                <div class="buttons"><a class="btn" href="contact">Get a quote <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://wa.me/60183570998?text=Hi%20Pro%20Event%2C%20I%27d%20like%20to%20discuss%20an%20upcoming%20event." class="btn outline whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="21" height="21" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp us</a></div>
+            </div>
+        </section>
+    </main>
     <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__grid">
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo">
-                        <span class="footer__logo-name">Pro Event &amp; Exhibit Works</span>
-                    </a>
-                    <p class="footer__tagline">Creating Extraordinary Experiences</p>
-                    <p class="footer__desc">East Malaysia's premium event and exhibition agency — delivering creative solutions from Kota Kinabalu to the rest of East Malaysia.</p>
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-                        <a href="#" class="footer__social-link footer__social-link--inactive" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-                    </div>
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="./"><img src="logo/pro-event.svg?v=558c9f04" alt="Pro Event &amp; Exhibit Works" width="180" height="41"></a><p>Kota Kinabalu, Sabah, Malaysia</p></div>
+                <div class="footer-links">
+                    <a href="services">Services</a>
+                    <a href="portfolio">Portfolio</a>
+                    <a href="products">Products</a>
+                    <a href="about">About us</a>
+                    <a href="insights">Insights</a>
+                    <a href="faq">FAQ</a>
+                    <a href="contact">Contact us</a>
+                    <a href="privacy">Privacy notice</a>
                 </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Services</h4>
-                    <ul class="footer__links">
-                        <li><a href="services.html">Event Management</a></li>
-                        <li><a href="services.html">Creative &amp; Design</a></li>
-                        <li><a href="services.html">Booth Design &amp; Fabrication</a></li>
-                        <li><a href="services.html">AV, Lighting &amp; Stage Production</a></li>
-                        <li><a href="services.html">Printing &amp; Branding Solutions</a></li>
-                        <li><a href="services.html">Event Rental</a></li>
-                        <li><a href="services.html">Custom Fabrication</a></li>
-                        <li><a href="services.html">Logistics &amp; Manpower</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Company</h4>
-                    <ul class="footer__links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4 class="footer__col-title">Contact</h4>
-                    <ul class="footer__contact-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Kota Kinabalu, Sabah</li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.99v.93z"/></svg><a href="tel:+60189023676">+6018 902 3676</a></li>
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:proeventexhibitworks@gmail.com">proeventexhibitworks@gmail.com</a></li>
-                    </ul>
-                    <div class="footer__coverage">
-                        <span>Coverage Area</span>
-                        <p>Sabah &nbsp;&middot;&nbsp; Sarawak &nbsp;&middot;&nbsp; East Malaysia</p>
+                <div class="footer-contact">
+                    <a href="mailto:events@proeventexhibitworks.my">events@proeventexhibitworks.my</a>
+                    <a href="tel:+60183570998">018-357 0998</a>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/profile.php?id=61574383752971" target="_blank" rel="noopener">Facebook <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                        <a href="https://www.instagram.com/proeventexhibitworks/" target="_blank" rel="noopener">Instagram <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
                     </div>
                 </div>
             </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Pro Event &amp; Exhibit Works. All rights reserved.</p>
-                <p>Kota Kinabalu, Sabah, Malaysia</p>
+            <div class="fine-print">
+                <span>© 2026 Pro Event &amp; Exhibit Works</span>
+                <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <a class="wa-float" href="https://wa.me/60189023676?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20your%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.862L.057 23.5a.5.5 0 00.609.61l5.79-1.453A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.952 9.952 0 01-5.187-1.449l-.361-.216-3.762.944.998-3.662-.235-.375A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    </a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-
-    <script src="js/main.js"></script>
+    <script src="js/source.js?v=b38d000c"></script>
+    <script src="js/main.js?v=f22cdfae"></script>
 </body>
 </html>
