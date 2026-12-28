@@ -593,7 +593,7 @@
     ];
 
     // Original catalogue drawings. All coordinates use a 240 × 160 artboard.
-    const ink = '#23242a', white = '#fff', grey = '#d6d7da', orange = 'var(--accent)', peach = '#ffc0ad';
+    const ink = '#23242a', white = '#fff', grey = '#d6d7da', accent = 'var(--accent)', tint = 'var(--red-tint)';
     const path = (d, fill = 'none', stroke = ink, width = 1.6) =>
         `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}"/>`;
     const ellipse = (x, y, rx, ry, fill = white, stroke = ink) =>
@@ -607,88 +607,88 @@
     const speaker = path('M46 47H91L102 41V124L91 130H46Z', grey)
         + path('M46 47L57 41H102L91 47Z', white)
         + path('M46 47H91V130H46Z', ink) + circle(68.5,101,17,grey) + circle(68.5,101,13,ink)
-        + circle(68.5,101,6,orange) + circle(68.5,65,10,grey) + circle(68.5,65,6,ink)
+        + circle(68.5,101,6,accent) + circle(68.5,65,10,grey) + circle(68.5,65,6,ink)
         + path('M95 62V78L98 76V60Z', ink);
     const truss = path('M43 125V35H197V125H182V50H58V125Z', white)
         + path('M43 50H197M58 35V50M182 35V50M43 125L58 110L43 95L58 80L43 65L58 50M197 125L182 110L197 95L182 80L197 65L182 50M58 50L73 35L89 50L104 35L120 50L136 35L151 50L167 35L182 50')
-        + mirror(path('M36 125H65V131H36Z', orange));
+        + mirror(path('M36 125H65V131H36Z', accent));
     const lens = circle(0,0,28,white) + circle(0,0,23,ink) + circle(0,0,16,grey)
-        + circle(0,0,11,ink) + circle(5,-5,3.6,white,white) + path('M-10 1A10 10 0 0 0 -2 10','none',orange,2);
-    const flash = path('M0 -10Q0 0 -9 0Q0 0 0 10Q0 0 9 0Q0 0 0 -10Z',orange,orange);
+        + circle(0,0,11,ink) + circle(5,-5,3.6,white,white) + path('M-10 1A10 10 0 0 0 -2 10','none',accent,2);
+    const flash = path('M0 -10Q0 0 -9 0Q0 0 0 10Q0 0 9 0Q0 0 0 -10Z',accent,accent);
     const display = path('M49 34H184L194 29V106L184 111H49Z',grey)
         + path('M49 34L59 29H194L184 34Z', white)
         + path('M49 34H184V111H49Z',ink)
         + path('M54 39H179V106H54Z',white)
-        + path('M54 96L88 62L132 106H54Z',peach,'none')
-        + circle(136,68,23,orange,'none')
+        + path('M54 96L88 62L132 106H54Z',tint,'none')
+        + circle(136,68,23,accent,'none')
         + path('M84 106L121 70L157 106ZM131 106L179 58V106Z',ink,'none')
         + path('M55 47H85M55 53H71','none',ink,2);
     const booth = path('M40 49H156V118H40Z',white) + path('M156 49L183 38V107L156 118Z',grey)
-        + path('M40 49L65 38H183L156 49Z',grey) + path('M40 49H156V66H40Z',orange)
-        + path('M156 49L183 38V55L156 66Z',peach) + path('M50 57H74','none',white,3)
+        + path('M40 49L65 38H183L156 49Z',grey) + path('M40 49H156V66H40Z',accent)
+        + path('M156 49L183 38V55L156 66Z',tint) + path('M50 57H74','none',white,3)
         + path('M50 118V72H57V118ZM141 118V72H149V118Z',ink)
-        + path('M74 77H118V102H74Z',ink) + path('M78 97L89 85L101 97L114 80V98H78Z',orange,'none')
+        + path('M74 77H118V102H74Z',ink) + path('M78 97L89 85L101 97L114 80V98H78Z',accent,'none')
         + path('M33 126L66 110H203L172 126Z',white)
         + path('M33 126H172L203 110V117L172 133H33Z',grey)
         + path('M115 101L132 94H176L160 101Z',white)
-        + path('M115 101H160V123H115Z',orange)
-        + path('M160 101L176 94V116L160 123Z',peach);
+        + path('M115 101H160V123H115Z',accent)
+        + path('M160 101L176 94V116L160 123Z',tint);
     const drawings = {
         'led-indoor': deck + mirror(path('M66 108H72V121H66Z',ink)) + display,
         'led-arch': deck + path('M53 121V35H172V121H149V58H76V121Z',ink)
             + path('M53 35L66 29H185L172 35Z',grey)
             + path('M172 35L185 29V115L172 121ZM76 58H149V64H89V115L76 121Z',grey)
             + path('M57 117V39H168V117H153V54H72V117Z',white)
-            + path('M57 87L72 72V117H57ZM57 71L72 56V64L57 79ZM153 97L168 82V117H153ZM153 81L168 66V74L153 89Z',orange,'none')
-            + path('M91 46H134','none',ink,3) + path('M110 121L119 111L128 121M119 112V130','none',orange,2),
-        'sound-system': mirror(speaker) + mirror(path('M34 72Q23 86 34 100M27 65Q10 86 27 107','none',orange,2.4))
+            + path('M57 87L72 72V117H57ZM57 71L72 56V64L57 79ZM153 97L168 82V117H153ZM153 81L168 66V74L153 89Z',accent,'none')
+            + path('M91 46H134','none',ink,3) + path('M110 121L119 111L128 121M119 112V130','none',accent,2),
+        'sound-system': mirror(speaker) + mirror(path('M34 72Q23 86 34 100M27 65Q10 86 27 107','none',accent,2.4))
             + path('M110 79V95M116 69V105M122 76V98M128 82V92','none',ink,2.2),
         truss: truss
             + path('M43 35L55 29H209L197 35ZM197 35L209 29V119L197 125Z',grey)
             + path('M197 50L209 44M197 65L209 59M197 80L209 74M197 95L209 89M197 110L209 104')
             + path('M69 57V70H84V57ZM155 57V70H170V57Z',ink)
-            + path('M76 50V57M162 50V57') + path('M71 69H82M157 69H168','none',orange,2),
+            + path('M76 50V57M162 50V57') + path('M71 69H82M157 69H168','none',accent,2),
         'lighting-full': path('M46 34H194V45H46Z',white)
             + repeat(10,i=>group(`translate(${46+i*14.8} 34)`,path(i%2===0?'M0 11L14.8 0':'M0 0L14.8 11')))
-            + mirror(path('M79 66L117 123H62Z',peach,'none') + path('M102 64L166 123H149Z',orange,'none')
+            + mirror(path('M79 66L117 123H62Z',tint,'none') + path('M102 64L166 123H149Z',accent,'none')
                 + path('M65 46V57Q65 66 75 66H80Q90 66 90 57V46')
                 + path('M70 57Q70 46 82 51L90 63L76 71Z',ink)
-                + path('M76 70L90 62','none',orange,3)
+                + path('M76 70L90 62','none',accent,3)
                 + path('M94 46V57L102 66L111 57V46Z',ink))
             + deck,
         'lighting-mood': path('M34 35Q120 90 206 35M34 35Q114 131 206 35')
             + repeat(7,i=>{
                 const t=(i+1)/8, x=34+172*t, y=35+110*t*(1-t);
-                return path(`M${x} ${y}v8`)+circle(x,y+12,4.7,i%2?white:orange);
+                return path(`M${x} ${y}v8`)+circle(x,y+12,4.7,i%2?white:accent);
             }) + mirror(path('M58 56V93M58 105V131','none',ink,1.3)
                 + path('M50 97L58 88L66 97V117L58 126L50 117Z',white)
-                + ellipse(58,107,4,10,orange)) + group('translate(120 110)',flash)
+                + ellipse(58,107,4,10,accent)) + group('translate(120 110)',flash)
             + group('translate(147 91) scale(.65)',flash) + group('translate(92 102) scale(.55)',flash),
-        'lighting-basic': mirror(path('M81 95L131 27H168L93 103Z',peach,'none')
+        'lighting-basic': mirror(path('M81 95L131 27H168L93 103Z',tint,'none')
             + path('M58 90V115H99V90M77 115V125M58 125H97V131H58Z',grey)
             + group('translate(78 94) rotate(32)',path('M-15 -17H15V11Q15 20 7 20H-7Q-15 20 -15 11Z',ink)
-                + ellipse(0,-17,15,6,orange) + path('M-9 4H9M-9 9H9','none',white,1.2))),
+                + ellipse(0,-17,15,6,accent) + path('M-9 4H9M-9 9H9','none',white,1.2))),
         backdrop: deck + path('M51 42L64 36H191V116L178 122H51Z',grey)
             + path('M51 42H178V122H51Z',white) + path('M178 42L191 36')
-            + circle(141,76,22,peach,'none')
-            + path('M51 94L74 71L125 122H51Z',orange,'none')
+            + circle(141,76,22,tint,'none')
+            + path('M51 94L74 71L125 122H51Z',accent,'none')
             + path('M78 122L119 81L161 122ZM139 122L178 83V122Z',ink,'none')
             + path('M61 54H96M61 61H81','none',ink,2.5),
         rostrum: path('M86 124L106 116H156L141 124V131H86Z',grey) + path('M86 124H141L156 116V123L141 131')
             + path('M97 56H128V121H97Z',white) + path('M128 56L144 50V114L128 121Z',grey)
             + path('M80 50H142L158 43V55L142 63H80Z',grey)
             + path('M80 50L98 43H158L142 50Z',white) + path('M80 50H142V63H80Z',ink)
-            + path('M93 62H132V95L113 103L93 95Z',orange) + path('M101 73H124M101 79H115','none',white,2)
+            + path('M93 62H132V95L113 103L93 95Z',accent) + path('M101 73H124M101 79H115','none',white,2)
             + path('M112 46V30L104 26M127 46V30L135 26')+path('M105 26L99 23M135 26L141 23','none',ink,5),
         'cold-spark': path('M92 94H137L151 87V123L137 130H92Z',grey)
             + path('M92 94L107 87H151L137 94Z',white) + path('M92 94H137V130H92Z',ink)
             + path('M101 104H126M101 110H126M101 116H126','none',grey,2)
-            + ellipse(121,90,8,2.4,orange) + mirror(path('M119 86L101 39M114 80L88 56M120 77L117 28','none',orange,1.5)
+            + ellipse(121,90,8,2.4,accent) + mirror(path('M119 86L101 39M114 80L88 56M120 77L117 28','none',accent,1.5)
                 + group('translate(85 46) scale(.65)',flash)+group('translate(102 26) scale(.45)',flash)
                 + path('M105 64L98 56M111 45L107 32M93 71L86 65')),
         launching: ellipse(120,125,46,8,grey) + path('M90 69H150V123C150 130 90 130 90 123Z',white)
-            + ellipse(120,69,35,8,ink) + path('M97 69V61C97 48 143 48 143 61V69C143 77 97 77 97 69Z',orange)
-            + ellipse(120,60,23,6,peach) + path('M120 27V42M86 33L96 45M154 33L144 45M73 55L84 58M167 55L156 58','none',orange,2.8)
+            + ellipse(120,69,35,8,ink) + path('M97 69V61C97 48 143 48 143 61V69C143 77 97 77 97 69Z',accent)
+            + ellipse(120,60,23,6,tint) + path('M120 27V42M86 33L96 45M154 33L144 45M73 55L84 58M167 55L156 58','none',accent,2.8)
             + path('M108 91L132 91L120 110Z',ink) + mirror(group('translate(62 81) scale(.74)',flash)),
         'booth-custom': booth,
         'booth-3d': path('M42 29H198V120H42Z',ink) + path('M47 35H193V114H47Z',white)
@@ -701,79 +701,79 @@
             + ellipse(56,55,29,2.5,white) + ellipse(81,36,23,2,white)
             + path('M100 80L88 113H76M99 83L93 112','none',ink,2.5))
             + path('M92 72L103 60H137L148 72L139 87H101Z',white)
-            + path('M93 72H147L139 87H101Z',ink) + path('M108 78H132','none',orange,3)
-            + path('M108 87H132V105H108Z',grey) + circle(120,96,7,ink) + circle(120,96,3,orange)
+            + path('M93 72H147L139 87H101Z',ink) + path('M108 78H132','none',accent,3)
+            + path('M108 87H132V105H108Z',grey) + circle(120,96,7,ink) + circle(120,96,3,accent)
             + ellipse(120,127,35,3,grey,'none'),
         videography: path('M58 57H80V43H142V60M63 59V37H125V44H73V61Z',grey)
             + path('M63 55H147V103H63Z',ink)
             + path('M147 66H165V94H147Z',grey) + path('M165 65L188 54V106L165 95Z',white)
             + path('M178 59V101M188 54H194V106H188Z',ink)
             + path('M48 66H111V108H48Z',white)
-            + path('M52 70H107V104H52Z',grey) + path('M72 77L90 87L72 97Z',orange)
-            + circle(131,70,6,orange) + path('M117 92H139M117 86H139','none',white,1.6)
+            + path('M52 70H107V104H52Z',grey) + path('M72 77L90 87L72 97Z',accent)
+            + circle(131,70,6,accent) + path('M117 92H139M117 86H139','none',white,1.6)
             + path('M100 103H131V112H100ZM111 112L90 134M122 112L142 134M116 112V134',ink,ink,3),
         photography: path('M51 57H88L98 41H138L150 57H181V122H51Z',grey)
             + path('M57 56V48H76V56ZM157 56V49H173V56Z',ink)
             + path('M51 68H181V116H51Z',ink)
-            + path('M52 70H75V116H52Z',orange)
+            + path('M52 70H75V116H52Z',accent)
             + path('M106 51H131','none',ink,3)
             + group('translate(121 90) scale(1.29)',lens)
             + circle(167,80,4,white) + group('translate(182 36)',flash)
             + group('translate(198 48) scale(.55)',flash),
         'cotton-candy': path('M87 96H151V130H87Z',white) + path('M151 96L163 91V124L151 130Z',grey)
-            + circle(140,117,5,orange) + path('M97 115H123M97 120H123')
+            + circle(140,117,5,accent) + path('M97 115H123M97 120H123')
             + path('M64 74Q67 106 119 106Q171 106 174 74Z',grey)
             + ellipse(119,74,55,10,white) + ellipse(119,74,11,5,ink)
             + path('M118 76L143 41','none',ink,3)
-            + path('M102 45Q89 28 111 24Q123 13 137 26Q157 21 159 41Q174 50 154 60Q144 71 127 59Q108 65 107 54Q96 54 102 45Z',peach)
+            + path('M102 45Q89 28 111 24Q123 13 137 26Q157 21 159 41Q174 50 154 60Q144 71 127 59Q108 65 107 54Q96 54 102 45Z',tint)
             + path('M111 39Q111 31 121 31M140 54Q151 55 151 47','none',white,3),
         popcorn: path('M82 44H159V93H82Z',white)
             + path('M87 44V93M154 44V93M121 46V64M99 62H144Q139 79 122 79Q105 79 99 62Z',grey)
-            + path('M84 91Q86 81 95 84Q102 74 110 84Q115 77 125 84Q134 72 141 80Q151 77 157 91Z',peach)
+            + path('M84 91Q86 81 95 84Q102 74 110 84Q115 77 125 84Q134 72 141 80Q151 77 157 91Z',tint)
             + path('M63 49L80 30H161L178 49Z',white)
-            + repeat(4,i=>path(`M${80+20*i} 30h10l${i*8-12} 19h-14Z`,orange,'none'))
-            + path('M63 49H178V54H63ZM78 93H164V117H78Z',orange)
+            + repeat(4,i=>path(`M${80+20*i} 30h10l${i*8-12} 19h-14Z`,accent,'none'))
+            + path('M63 49H178V54H63ZM78 93H164V117H78Z',accent)
             + path('M95 100H146M103 108H137','none',white,2)
-            + circle(93,118,17,white) + circle(93,118,11,grey) + circle(93,118,4,orange)
+            + circle(93,118,17,white) + circle(93,118,11,grey) + circle(93,118,4,accent)
             + path('M155 118V134M149 134H162M164 99L185 89H201','none',ink,3),
         'cocktail-table': ellipse(120,122,37,8,grey)
             + path('M115 56H125V112Q125 119 143 122Q120 127 97 122Q115 118 115 112Z',white)
             + path('M67 45V52C67 69 173 69 173 52V45Z',ink)
             + ellipse(120,45,53,13,white)
-            + path('M70 48C78 61 162 61 170 48','none',orange,2.8)
+            + path('M70 48C78 61 162 61 170 48','none',accent,2.8)
             + path('M89 38Q106 34 124 35','none',grey,2.6),
         'tiffany-chair': path('M81 37L90 132H96L90 36ZM147 36L138 132H144L155 34Z',white)
             + path('M80 32H156V39H80ZM85 69H151V75H85Z',white)
             + repeat(5,i=>group(`translate(${95+11.5*i} 39)`,path('M0 0H3L4 13L3 30H0L-1 13Z',grey)))
-            + path('M87 81H151L161 94H78Z',peach)
-            + path('M78 94H161V101H78Z',orange)
+            + path('M87 81H151L161 94H78Z',tint)
+            + path('M78 94H161V101H78Z',accent)
             + path('M81 101H87L85 137H79ZM151 101H157L159 137H153Z',white) + path('M84 118H154','none',ink,3),
         'lounge-sofa': path('M48 94V59Q48 50 57 50H183Q192 50 192 59V94Z',grey)
             + mirror(path('M58 89V64Q58 57 65 57H113Q119 57 119 64V89Z',white)
                 + path('M64 104H117V89H62Z',white))
-            + mirror(path('M59 79L71 59L95 72L83 91Z',peach) + path('M50 109V130H56L61 109Z',ink))
+            + mirror(path('M59 79L71 59L95 72L83 91Z',tint) + path('M50 109V130H56L61 109Z',ink))
             + path('M39 89Q39 82 45 82H56Q62 82 62 89V103H178V89Q178 82 184 82H195Q201 82 201 89V119H39Z',white)
-            + path('M62 103H178M39 116H201','none',orange,2),
+            + path('M62 103H178M39 116H201','none',accent,2),
         barricade: path('M46 132V49Q46 40 55 40H185Q194 40 194 49V132M46 101H194','none',ink,4)
             + repeat(11,i=>path(`M${58+12.4*i} 41V101`,'none',ink,2.1))
             + mirror(path('M31 135L58 122M46 117L34 134M46 117L57 122','none',ink,3))
             + path('M82 57H158V83H82Z',white)
-            + repeat(4,i=>path(`M${85+16*i} 80l9 -20h8l-9 20Z`,orange,'none')),
+            + repeat(4,i=>path(`M${85+16*i} 80l9 -20h8l-9 20Z`,accent,'none')),
         'welcome-arch': path('M60 128V79A60 60 0 0 1 180 79V128H165V79A45 45 0 0 0 75 79V128Z',white)
             + path('M68 126V79A52 52 0 0 1 172 79V126','none',grey,2.1)
             + mirror(path('M53 126H83V133H53Z',ink))
-            + path('M57 73Q32 71 34 55Q49 52 57 73ZM65 50Q45 42 55 29Q70 36 65 50ZM179 88Q188 61 204 65Q206 78 179 88Z',peach)
-            + circle(60,63,10,orange)+circle(76,53,11,white)+circle(75,70,9,peach)
-            + circle(177,96,11,white)+circle(168,84,8,orange),
+            + path('M57 73Q32 71 34 55Q49 52 57 73ZM65 50Q45 42 55 29Q70 36 65 50ZM179 88Q188 61 204 65Q206 78 179 88Z',tint)
+            + circle(60,63,10,accent)+circle(76,53,11,white)+circle(75,70,9,tint)
+            + circle(177,96,11,white)+circle(168,84,8,accent),
         balloon: path('M74 84L121 126L167 88M120 72L121 126M96 100L121 126L144 100')
-            + ellipse(78,70,21,25,peach) + ellipse(161,70,21,25,white)
-            + ellipse(120,49,25,29,orange) + ellipse(97,86,20,24,white) + ellipse(143,86,20,24,orange)
+            + ellipse(78,70,21,25,tint) + ellipse(161,70,21,25,white)
+            + ellipse(120,49,25,29,accent) + ellipse(97,86,20,24,white) + ellipse(143,86,20,24,accent)
             + path('M105 46Q105 34 117 31M65 70Q65 61 73 57M131 84Q131 75 140 73','none',white,3)
             + path('M121 124Q107 113 106 125Q106 131 121 124Q135 114 136 124Q136 134 121 124M121 126L113 139M121 126L129 139','none',ink,2),
         'neon-sign': path('M45 46H195V116H45Z',ink)
             + path('M77 46L94 28H146L163 46M195 104H204V131H174')
             + circle(54,55,2,white) + circle(186,55,2,white)
-            + path('M63 99V63L83 99V63M113 63H95V99H113M95 81H110M148 81C148 57 123 57 123 81S148 105 148 81ZM159 99V63L179 99V63','none',orange,5)
+            + path('M63 99V63L83 99V63M113 63H95V99H113M95 81H110M148 81C148 57 123 57 123 81S148 105 148 81ZM159 99V63L179 99V63','none',accent,5)
             + path('M63 99V63L83 99V63M113 63H95V99H113M95 81H110M148 81C148 57 123 57 123 81S148 105 148 81ZM159 99V63L179 99V63','none',white,1.3)
     };
 
