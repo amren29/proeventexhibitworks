@@ -327,6 +327,10 @@ if (brief) {
     const fileChoice = document.getElementById('quote-file-choice');
     const includeFile = document.getElementById('include-whatsapp-file');
     let selectedFile = '';
+    let chosenDuringLoad = '';
+    includeFile.addEventListener('change', () => {
+        chosenDuringLoad = includeFile.checked && document.readyState !== 'complete' ? files.value : '';
+    });
     form.querySelector('.quote-chat').hidden = false;
 
     // The same input may describe three different things. Only submit its visible value.
@@ -485,6 +489,7 @@ if (brief) {
         quoteChat.href = url;
         if (files.value !== selectedFile) {
             selectedFile = files.value;
+            chosenDuringLoad = '';
             includeFile.checked = false;
         }
         fileChoice.hidden = !selectedFile || !validFileLink(selectedFile);
@@ -520,6 +525,7 @@ if (brief) {
         updateDraft();
     });
     form.addEventListener('reset', () => {
+        chosenDuringLoad = '';
         includeFile.checked = false;
         if (!referenceBox.hidden) clearReference();
         clearExample();
@@ -536,8 +542,11 @@ if (brief) {
         updateMinimumDate();
         updateDraft();
     }
-    window.addEventListener('pageshow', () => {
-        includeFile.checked = false;
+    window.addEventListener('pageshow', event => {
+        // A visitor can tick the box before a slow image finishes loading.
+        // Never restore consent from a previous visit or for a different file.
+        if (event.persisted || !chosenDuringLoad || chosenDuringLoad !== files.value) includeFile.checked = false;
+        chosenDuringLoad = '';
         refreshQuote();
     });
     date.addEventListener('focus', updateMinimumDate);
